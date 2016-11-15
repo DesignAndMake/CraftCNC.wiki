@@ -1,4 +1,8 @@
 #Assembly instructions: D1 CNC
+
+[‘C’ Section Assembly](#c-section-assembly)
+[‘Y’ Axis Assembly](#y-axis-assembly)
+
 ##‘C’ Section Assembly
 
 ![Fig 1](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/fig%201.png)
