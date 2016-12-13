@@ -126,25 +126,59 @@ Note: this will be a tight fit so all holes must be inline through all ‘C’ p
 ##‘Y’ Axis Section
 
 Fig 17
+
+![Fig 17]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig17.png)
+
 ‘Y’ axis assembly
+
 Fig 18
+
+![Fig 18]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig18.png)
 Select Panel (YB, YBP, YF, YM) 6 CS corner supports, USB fixture, Power socket and PS holder 4xM3x20mm bolts/nuts and the Stop button
+
 Fig 19
+
+![Fig 19]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig19.png)
 Push fit ‘YF’ panel into 2 corner supports
+
 Fig 20
+
+![Fig 20]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig20.png)
 Note: The stop button requires a 5mm recess in either the inner or outer surface of the YF panel. This can be chamfered during assembly with a drill bit or etched in during the laser profiling phase.
+
 Fig21
+
+![Fig 21]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig21.png)
 Insert YM panel into 2 corner supports.
+
 Fig 22
+
+![Fig 22]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig22.png)
+
 Insert YBP panel into 2 corner supports. Fit power socket into holder and with USB attach to YBP panel
 Note: the power socket should be mounted with the trminal blocks facing down. This will aid assembly during the electronics stage.
+
 Fig23
+
+![Fig 23]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig23.png)
 Push fit securing nuts into power socket holder.
 Note 2xM3x20mm are used for power socket and 2xM3x15mm bolts for the USB socket fixture. If longer trim as required.
+
 Fig 24
-Assemble all sections as image.
+
+![Fig 24]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig24.png)Assemble all sections as image.
+
 Fig 25
 Assemble Y axis top section with limit switch and bearing blocks.
+
 Fig26
 Select YT panel, 4xbearing blocks, 2x230x8mm steel rails, 4xBSC rail supports, 1x 14 tooth pinion gear, 1xGH gear housing, 1x limit switch and 4x bearing blocks.
 Bolts and washers = 6xM6x50mm, 16xM4x12mm, 2xM2x19mm, 4xM3x15mm.
