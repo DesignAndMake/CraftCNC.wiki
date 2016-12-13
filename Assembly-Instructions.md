@@ -864,55 +864,153 @@ Fig 114
 
 > Note: only finger tight for the time being.
 
-Assembly instructions
-ELECTRONICS ASSEMBLY
+#Assembly instructions
+##‘X’ Electronics Section
+
 Fig 115
+
+![Fig 115]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig115.png)
+
 Select Arduino board, G’shield board and the CB circuit board holder.
+
 Fig 116
+
+![Fig 116]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig116.png)
+
 The assembled unit will be fitted into the machine from the base YB panel axis.
+
 Fig 117
+
+![Fig 117]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig117.png)
+
 Assemble the circuit boards, plug them together as image and Fig 117 and 118
+
 Fig 118
-Note: please ensure that the GND from Arduino plugs into the GND from the G shield board
+
+![Fig 118]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig118.png)
+
+> Note: please ensure that the GND from Arduino plugs into the GND from the G shield board
 Fig 119
-Insert the power and USB connections (at one end of the board) into the CB housing first and then manoeuvre the boards carefully into position as F
+
+![Fig 119]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig119.png)
+
+Insert the power and USB connections (at one end of the board) into the CB housing first and then manoeuvre the boards carefully into position as Fig121
+
 Fig 120
+
+![Fig 120]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig120.png)
+
 Insert the USB and Power end into the CB housing assembly and slightly pull the outer casing until the boards click into position at the back
+
 Fig121
+
+![Fig 121]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig121.png)
+
 The assembled boards should look like this.
+
 Fig122
+
+![Fig 122]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig122.png)
+
 Carefully turn the machine on its side and remove the 6xM6 bolts from the bottom panel. The Assembled control unit will sit inside the machine at the back.
+
 Fig 123
+
+![Fig 123]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig123.png)
+
 Note: Make and fit PCB board.
-For construction details, please see appendix A.
+> For construction details, please see appendix A.
+
 Fig 124
+
+![Fig 124]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig124.png)
+
 Ensure the 8pin terminals are facing inwards.
+
 Fig 125
+
+![Fig 125]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig125.png)
+
 Connect the terminals from left to right as picture Connect all common cables from XYZ switches into the right-hand (GND) terminal and ZYX control switches as image.
-Note: Connections as follows: 0 is no connection and 1 is a connection from left to right. 01010110
+> Note: Connections as follows: 0 is no connection and 1 is a connection from left to right. 01010110
+
 Fig 126
+
+![Fig 126]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig126.png)
+
 Take 2 core cable and trim to 600mm and a single core cable trimmed to 250mm and 2x spade connectors
+
 Fig 127
+
+![Fig 127]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig127.png)
+
 Fit spade connections and connect to the emergency stop button.
-Note: Connect Red cable to common (C) terminal and orange to NC terminal.
+> Note: Connect Red cable to common (C) terminal and orange to NC terminal.
+
 Fig 128
+
+![Fig 128]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig128.png)
+
 Connect red cable to the + red power socket connector and the black cable to the negative black terminal connector.
+
 Fig 129
+
+![Fig 129]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig129.png)
+
 On the G shield board now connect the orange return from the stop button to the positive connection and the black cable from the power socket to the GND connection.
+
 Fig130
+
+![Fig 130]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig130.png)
+
 Connect the X,Y,Z stepper motors as image and indicted on the G shield board.
-Note: Ensure the cables are paired so that the motors operate correctly and as previously discussed… see fig 57
+> Note: Ensure the cables are paired so that the motors operate correctly and as previously discussed… see fig 57
+
 Fig131
+
+![Fig 131]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig131.png)
+
 Ensure that all cabling is correctly wired and cables will not get pinched during the reassembly of the bottom YB panel.
+
 Fig 132
+
+![Fig 132]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig132.png)
+
 Reassemble bottom panel and finger tighten nuts.
-Note: Either at this point or prior It is important to flash the Arduino with the Grbl controller and test the machine operation.
+> Note: Either at this point or prior It is important to flash the Arduino with the Grbl controller and test the machine operation.
+
 See Appendix B
+
 Fig 133
+
+![Fig 133]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig133.png)
+
 Install the control software and adjust the machine control files as indicated in appendix ‘C’.
+
 See appendix C
+
 Assembly instructions
 COVERS AND DREMEL FIXTURE ASSEMBLY
+
 Fig 134
 After checking the operation of the machine proceed to add the front and back covers
 Fig 135
