@@ -3,7 +3,8 @@
 1. [‘C’ Section Assembly](#c-section-assembly)
 2. [‘Y’ Axis Section](#y-axis-section)
 3. [‘X’ Axis Section](#x-axis-section)
-4. [Appendix D](#appendix-d)
+4. [‘Z’ Axis Section](#z-axis-section)
+5. [Appendix D](#appendix-d)
 
 ##‘C’ Section Assembly
 Fig1
@@ -590,7 +591,7 @@ Fig 77
 > Note: When all panels of the index panles are secured with the M6 bolts ensure the nuts are aligned parallel to the edge of machine table to avoid collision with bearing blocks. If the nuts make contact with bearing blocks before the limit switch toggle the limit switch will not operate.
 
 #Assembly instructions
-##‘Z’ Axis Assembly
+##‘Z’ Axis Section
 
 Fig78
 Select ZFP front panel, 4x bearing blocks, 16xM4x15x20mm bolts
