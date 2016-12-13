@@ -1327,7 +1327,7 @@ Tighten the 4 bolts on the X axis index table.
 
 
 Assembly instructions
-Appendix A
+##Appendix A
 G Shield PCB and 8pin connector instructions
 Fig A1
 Select the 8 pin 0.1 connector and the Grbl G shield PCB.
