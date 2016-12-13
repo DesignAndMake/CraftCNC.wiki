@@ -30,12 +30,21 @@ Insert the nuts until they are flush with the inside surface.
 
 Using an M6 70mm bolt slightly engage the thread and between vice jaws or using a mallet apply some pressure to secure the nuts into position.
 
-Fig 6
+![Fig 6]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig6.png)
+
 Push 10mm OP and CP panels into slots in ZASL and ZASR Z axis supports.
-Fig7
+
+![Fig 7]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig7.png)
+
 Position the support on a desk and push the panels into the 10mm slots within the fixture
-Fig 8
+
+![Fig 8]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig8.png)
+
 Repeat the process for the other’ C’ side section.
+
 Fig 9
 Select 3mm inner ‘C’ panels (CSPi, CSPO and OSP)
 Note: CSPi and CSPO panels slot either side of main CP panel.
