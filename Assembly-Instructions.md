@@ -1073,6 +1073,7 @@ Fig141
 
 ![Fig 141]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig141.png)
+
 Heat the CSO outer panel to the same consistency.
 
 Fig 142
@@ -1163,6 +1164,7 @@ Fig153
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig153.png)
 
 After heating the panel to the required consistency, push the CCO panel into position. Hold while cooling.
+
 Fig 154
 
 ![Fig 154]
