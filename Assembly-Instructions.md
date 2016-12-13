@@ -64,10 +64,12 @@ Align all holes in panels as Fig 12,13
 ![Fig 12]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig12.png)
 
+Fig12
+
 ![Fig 13]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig13.png)
 
-Fig13a
+Fig13
 
 ![Fig 13a]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig13a.png)
