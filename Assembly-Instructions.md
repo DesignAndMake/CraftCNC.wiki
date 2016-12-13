@@ -4,7 +4,7 @@
 2. [‘Y’ Axis Section](#y-axis-section)
 3. [‘X’ Axis Section](#x-axis-section)
 4. [‘Z’ Axis Section](#z-axis-section)
-5. [Machine Covers and Dremel Fixture Assembly](#machine-covers-and-dremel-fixture-assembly)
+5. [Machine Covers And Dremel Fixture Assembly](#machine-covers-and-dremel-fixture-assembly)
 6. [Appendix A](#appendix-a)
 7. [Appendix B](#appendix-b)
 8. [Appendix C](#appendix-c)
@@ -1012,7 +1012,7 @@ Install the control software and adjust the machine control files as indicated i
 ### **See appendix C**
 
 #Assembly instructions
-##Machine Covers and Dremel Fixture Assembly
+##Machine Covers And Dremel Fixture Assembly
 
 Fig 134
 
