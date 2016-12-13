@@ -594,59 +594,174 @@ Fig 77
 ##‘Z’ Axis Section
 
 Fig78
+
+![Fig 78]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig78.png)
+
 Select ZFP front panel, 4x bearing blocks, 16xM4x15x20mm bolts
+
 Fig 79
-Note: There are recesses built into the back of ZASL and ZASR to allow for the head of the bearing block fixing bolts.
+
+![Fig 79]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig79.png)
+
+> Note: There are recesses built into the back of ZASL and ZASR to allow for the head of the bearing block fixing bolts.
+
 Fig80
+
+![Fig 80]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig80.png)
+
 Attach the bearing blocks.
 Note: insert 8mm rail whilst tightening bolts.
+
 Fig 81
+
+![Fig 81]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig81.png)
+
 Select ZBSH ball screw bearing holder, 2x ball screw nuts,4xM3x19mm bolts and 8 nuts.
-Note the second brass nut is to remove back lach that may occur in the z axis.
+> Note the second brass nut is to remove back lach that may occur in the z axis.
+
 Fig 82
+
+![Fig 82]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig82.png)
+
 Attach the ball screw nut to ZBSH and then add 4 nuts.
-Note: the original ball screw nut (that comes with the ball screw), usually have 4xM3 tapped holes for securing. If not, 4 extra nuts will be required to secure the brass nut first.
+> Note: the original ball screw nut (that comes with the ball screw), usually have 4xM3 tapped holes for securing. If not, 4 extra nuts will be required to secure the brass nut first.
+
 Fig83
+
+![Fig 83]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig83.png)
+
 Drop the second brass nut onto the upstanding bolts. Offer the whole unit to the Ballscrew thread and check the the brass nuts and assembly move freely up and down the ball screw shaft. Unscrew the M3 nuts (between the brass nuts) until backlash is removed. Finally tighten the top M3 nuts to secure the position. Check again that the unit moves freely on the ball screw.
+
 Fig84
+
+![Fig 84]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig84.png)
+
 Select stepper motor (total lead screw length required=175mm) M&BS motor support, 4xM3x10mm bolts with washers and 2xM4x25mm bolts and nuts.
 See Fig83>Fig85 before fitting whole unit to ZFP panel
+
 Fig 85
+
+![Fig 85]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig85.png)
+
 Fix motor to M&BS support using 4xM3x10mm bolts and the whole assembly to ZFP panel using 2xM4x25mm bolts and nuts.
-Note: do not use bolts longer than 10mm when securing motor support to motor. Bolts should be trimmed in length if depth of motor securing thread is in question. Longer bolts could either push out original motor bolts or damage thread.
+> Note: do not use bolts longer than 10mm when securing motor support to motor. Bolts should be trimmed in length if depth of motor securing thread is in question. Longer bolts could either push out original motor bolts or damage thread.
+
 Fig86
+
+![Fig 86]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig86.png)
+
 Fix motor assemblely securely to ZFP panel.
-Note: ensure that BZSH, ball screw holder, is already threaded on the ballscrew rod before securing the z axis stepper motor.
+> Note: ensure that BZSH, ball screw holder, is already threaded on the ballscrew rod before securing the z axis stepper motor.
+
 Fig87
+
+![Fig 87]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig87.png)
+
 Selcect ZFP panel, 4xM6x20mm bolts 4 small washers and 2xM6x70mm bolt, nuts and large washers.
+
 Fig 88
+
+![Fig 88]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig88.png)
+
 Using the 4xM620 bolts and washers attach ZFP panel to the ZASL and ZASR supports.
+
 Fig 89
+
+![Fig 89]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig89.png)
+
 Tighten 4 bolts fixing ZFP panel in situ.
+
 Fig 90
+
+![Fig 90]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig90.png)
+
 Also when fixing front bolts tighten the 2 inner side bolts where indicated
+
 Fig91
+
+![Fig 91]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig91.png)
+
 Select the limit switch, 2xM2x19mm bolts and nuts. Split the 4 core ribbon cable into 2 core and cut length of 900mm.
+
 Fig 92
+
+![Fig 92]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig92.png)
+
 Fit spade connections to limit switch, attach the limit switch to ZFP panel and thread cable through cable holes to the YB panel at the base of the machine.
-Note: it is adviseable to thread the limit switch cabling through one side of the machine and the stepper motor cabling through the other side. This should mitigate electronic interferance between motors and switches.
+> Note: it is adviseable to thread the limit switch cabling through one side of the machine and the stepper motor cabling through the other side. This should mitigate electronic interferance between motors and switches.
+
 Fig93
+
+![Fig 93]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig93.png)
+
 Select 2xCS supports 1xbearing 22x8x7mm, ZT panel, 2xM6x70mm bolts,nuts and large washers.
+
 Fig 94
+
+![Fig 94]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig94.png)
+
 Push fit bearing into ZT panel, push ZT panel into CS supports and assemble all onto the CP panel.
+
 Fig 95
+
+![Fig 95]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig95.png)
+
 Select ZF, ZB panels, DBB bottom bracket, DTBB top bracket back, 2x8mmx400mm vacuum tubing. Bolts and nuts = 2xM4x40mm,2xM4x25mm and 2xM3x19mm
+
 Fig 96
+
+![Fig 96]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig96.png)
+
 Push fit 2 nuts into DBB fixture and push fit the vacuum tube.
+
 Fig 97
+
+![Fig 97]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig97.png)
+
 Using the M4x40mm bolts assemble ZF, ZB and the DBB housing.
+
 Fig 98
+
+![Fig 98]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig98.png)
+
 Push fit the nuts into the DTBB
+
 Fig 99
+
+![Fig 99]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig99.png)
+
 Offer up the ZB, ZT assembly and secure to the ZBSH ball screw bearing holder using 2xM4x25mm bolts
-Note: this should be assembled with all parts in situ.
+> Note: this should be assembled with all parts in situ.
+
 Fig 100
+
+![Fig 100]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig100.png)
+
 Tighten bolts and check operation of the ballscrew on the Z axis by hand turning the ball screw.
+
 Fig101
 From the back of the machine ensure that the limit switch clicks when the machine is in the full home position in Z.
 Fig 102
