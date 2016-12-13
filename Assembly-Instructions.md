@@ -93,7 +93,7 @@ Select C section back panels (BT and BB)
 Insert both panels through the ‘C’ panels.
 Note: this will be a tight fit so all holes must be inline through all ‘C’ panels
 
-Assembly instructions
+#Assembly instructions
 ##‘Y’ AXIS SECTION
 
 Fig 17
