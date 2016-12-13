@@ -1006,7 +1006,7 @@ Fig 133
 
 Install the control software and adjust the machine control files as indicated in appendix ‘C’.
 
-See appendix C
+**See appendix C**
 
 Assembly instructions
 COVERS AND DREMEL FIXTURE ASSEMBLY
