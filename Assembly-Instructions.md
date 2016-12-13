@@ -1346,7 +1346,7 @@ Fig A3
 ![Fig A3]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A3.png)
 
-Note: Ensure the terminal connections for the cable are facing inwards
+> Note: Ensure the terminal connections for the cable are facing inwards
 
 Fig A4
 
