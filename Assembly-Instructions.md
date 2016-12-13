@@ -349,67 +349,207 @@ Attach PTFE self adhesive feet to the base of machine.
 ##‘X’ Axis Section
 
 Fig 47
+
+![Fig 45]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig45.png)
 Select XB, XT, XF, XBP, XR, XL panel’s.
 4xCS corner supports 4X bearing blocks, 16xM4X12mm bolts and 4xM6x50mm bolts.
+
 Fig 48
+
+![Fig 48]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig48.png)
+
 Push fit CS supports and the side panels.
-Note: when assembling the X axis ensure that the motor location (XB panel) is situated toward the front of the machine and the cable clearance section is facing left …Do not insert bolts at this stage.
+> Note: when assembling the X axis ensure that the motor location (XB panel) is situated toward the front of the machine and the cable clearance section is facing left …Do not insert bolts at this stage.
+
 Fig 49
+
+![Fig 49]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig49.png)
+
 Check the motor fits correctly into XB panel.
+
 Fig 50
+
+![Fig 50]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig50.png)
+
 Attach the bearing blocks and the limit switch.
-Note: insert the 8mm rails when tightening the bearing blocks to ensure smooth operation of bearings.
+> Note: insert the 8mm rails when tightening the bearing blocks to ensure smooth operation of bearings.
+
 Fig 51
+
+![Fig 51]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig51.png)
+
 Select the limit switch, 2xM2x19mm bolts and nuts. Split the 4 core ribbon cable into 2 core and cut length of 600mm.
+
 Fig 52
+
+![Fig 52]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig52.png)
+
 Attach 2 spade connectors to the limit switch and fit onto the XT panel. Thread the cable through the cable hole.
+
 Fig 53
+
+![Fig 53]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig53.png)
+
 Select GH gear housing, 4xM3m15mm bolts, metal 14 tooth pinion and stepper motor.
-Note: before attachment of the motor to XT panel, check the stepper wires are facing left
+> Note: before attachment of the motor to XT panel, check the stepper wires are facing left
+
 Fig 54
-Note: ensure that the fixing bolts are no longer than 15mm as this will either push out original motor bolts or damage thread. (where indicated)
+
+![Fig 54]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig54.png)
+
+> Note: ensure that the fixing bolts are no longer than 15mm as this will either push out original motor bolts or damage thread. (where indicated)
+
 Fig55
+
+![Fig 55]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig55.png)
+
 Push fit the GH gear holder into XT panel.
+
 Fig56
+
+![Fig 56]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig56.png)
+
 Attach the motor with the 4 bolts.
-Note: attach the pinion gear to the motor before assembly
+> Note: attach the pinion gear to the motor before assembly
+
 Fig 57
+
+![Fig 57]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig57.png)
+
 Select 4 core ribbon cable, 4 pin solderless connector and digital multimeter.
-Note: the wires from the motor need to be in pairs for the stepper motor to perform correctly.Identify the pairs with the multimeter or another device. Fig57 it is (blue/red and Green/Black) in this examlpe that are paired. There will be an identifiable resitance when the correct cables are selected. Alternitvely, holding the cabel ends togerher and turning the motor by hand will indicate which cables are paired as it is possible to feel the resistence from the motor.
+> Note: the wires from the motor need to be in pairs for the stepper motor to perform correctly.Identify the pairs with the multimeter or another device. Fig57 it is (blue/red and Green/Black) in this examlpe that are paired. There will be an identifiable resitance when the correct cables are selected. Alternitvely, holding the cabel ends togerher and turning the motor by hand will indicate which cables are paired as it is possible to feel the resistence from the motor.
+
 Fig58
+
+![Fig 58]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig58.png)
+
 Select solderless clip to attach the stepper motors to the ribbon cable.
-Note: other types of electrical connector can be used to connect the motor to the ribbon cable…see Fig 58a
+> Note: other types of electrical connector can be used to connect the motor to the ribbon cable…see Fig 58a
+
 Fig58a
+![Fig 58a]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig58a.png)
+
 Fig 59
-Note: if using the clip type of connector (as in Fig 58), only remove a small section of the insulation to expose the electrical cable. This enables the cables to be clipped under the electrode. Ensure the plastic retaining clip is firmly clamped together so the cables can’t escape. Check again with the multimeter after assembly ensuring correct connection.
+
+
+![Fig 59]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig59.png)
+
+> Note: if using the clip type of connector (as in Fig 58), only remove a small section of the insulation to expose the electrical cable. This enables the cables to be clipped under the electrode. Ensure the plastic retaining clip is firmly clamped together so the cables can’t escape. Check again with the multimeter after assembly ensuring correct connection.
+
+
+
 Fig 60
+
+
+![Fig 60]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig60.png)
+
 Place the XB panel on the machine ensuring the motor location hole is nearest the machine.
+
 Fig 60a
+
+![Fig 60a]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig60a.png)
+
 Fit the side panels and corner supports
+
 Fig 61
+
+![Fig 61]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig61.png)
+
 Position the XT panel to the side of the X axis and thread all cables through and into the ‘Y axis’ enclosure.
 Fig 62
+
+![Fig 62]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig62.png)
 Selcect 4 bolts 4xM6x50mm and nuts.
+
 Fig 63
+
+![Fig 63]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig63.png)
 locate the stepper motor into the XB panel and bolt the XT, XB panels together. Using the bolts
+
 Fig 64
+
+![Fig 64]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig64.png)
+
 Select DG gear and 2x10mm bearings
+
 Fig 65
+
+![Fig 65]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig65.png)
+
 Push fit bearings into DG gear back and front.
+
 Fig 66
+
+
+![Fig 66]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig66.png)
+
 Assemble gear and check operation on the machine.
+
 Fig 67
+
+
+![Fig 67]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig67.png)
+
 Check gear is rotating correctly with the motor
+
 Fig 68
+
+![Fig 68]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig68.png)
+
 Select XR panel, double sided mounting tape, YAR ‘Y’ axis rack, 4 BSC bearing support caps and 8xM4x25mm bolts and nuts.
+
 Fig 69
+
+![Fig 69]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig69.png)
+
 Cut a 5mm strip of the mounting tape and stick to the edge of the rack. Insert the rack and remove the protective film. Firmly push the rack into place.
+
 Fig 70
+
+![Fig 70]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig70.png)
+
 Push fit BSC bearing support caps onto rails after inserting through bearing blocks. Offer up the XR panel to machine,engage gears first and align all fixing holes: insert bolts.
+
 Fig 71
+
+![Fig 71]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig71.png)
+
 Select LST Limit switch toggle and 1xM3x19 ro 20mm bolt and nut.
+
 Fig 72
+
+![Fig 72]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig72.png)
+
 Fit LST limit switch toggle.
+
 Fig73
 Select IP1, IP2 and index table panels and 4xM6x20mm bolts washers and nuts, 22xM3 nuts only.
 Fig 74
