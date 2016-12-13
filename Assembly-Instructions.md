@@ -32,25 +32,35 @@ Fig 4
 
 Insert the nuts until they are flush with the inside surface.
 
+Fig 5
+
 ![Fig 5]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig5.png)
 
 Using an M6 70mm bolt slightly engage the thread and between vice jaws or using a mallet apply some pressure to secure the nuts into position.
+
+Fig 6 
 
 ![Fig 6]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig6.png)
 
 Push 10mm OP and CP panels into slots in ZASL and ZASR Z axis supports.
 
+Fig 7 
+
 ![Fig 7]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig7.png)
 
 Position the support on a desk and push the panels into the 10mm slots within the fixture
 
+Fig 8 
+
 ![Fig 8]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig8.png)
 
 Repeat the process for the other’ C’ side section.
+
+Fig 9
 
 ![Fig 9]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig9.png)
@@ -58,25 +68,33 @@ Repeat the process for the other’ C’ side section.
 Select 3mm inner ‘C’ panels (CSPi, CSPO and OSP)
 > Note: CSPi and CSPO panels slot either side of main CP panel.
 
+Fig 10
+
 ![Fig 10]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig10.png)
 
 Push panels into place as image
+
+Fig 11
 
 ![Fig 11]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig11.png)
 
 Align all holes in panels as Fig 12,13
 
+Fig 12
+
 ![Fig 12]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig12.png)
 
 Fig12
 
+Fig 13
+
 ![Fig 13]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig13.png)
 
-Fig13
+Fig13a
 
 ![Fig 13a]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig13a.png)
@@ -84,15 +102,21 @@ Fig13
 Insert the 2xM6x30mm bolts and nuts.
 Note: do not fully tighten nuts. It is easier to push the bolts through at this stage and tighten later.
 
+Fig 14
+
 ![Fig 14]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig14.png)
 
 Image of ‘C’ panels, left and right assemblies
 
+Fig 15
+
 ![Fig 15]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig15.png)
 
 Select C section back panels (BT and BB)
+
+Fig 16
 
 ![Fig 16]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig16.png)
