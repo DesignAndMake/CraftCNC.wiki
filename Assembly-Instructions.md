@@ -87,8 +87,6 @@ Fig 12
 ![Fig 12]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig12.png)
 
-Fig12
-
 Fig 13
 
 ![Fig 13]
