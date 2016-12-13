@@ -243,37 +243,107 @@ Fig 32
 
 
 Fig 33
+
+![Fig 33]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig33.png)
+
 Split the 4 core ribon cable into 2 core and cut length of 600mm , attach 2 spade connectors
+
 Fig34
+
+![Fig 34]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig34.png)
+
 Attach a spade connector to ‘C’ (common) and the other connector to ‘NO’ (normally open) on the limit switch and feed cable through the holes to the electronics area in the centre rear of the machine.
+
 Fig 35
+
+![Fig 35]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig35.png)
+
 Position ‘YT’ panel top ensuring the base of motor clips into YB panel and align bolt holes.
+
 Fig36
+
+![Fig 36]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig36.png)
+
 Select YR panel, DG drive gear, YAR rack, 4xBSC bearing support caps, LST limit switch toggle, mounting tape and 2x10mm small bearings. Bolts and nuts = 8xM4x25mm and 1xM3x20mm
+
 Fig 37
+
+![Fig 37]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig37.png)
+
 Cut a 5mm strip of the mounting tape and attach to YAR rack.
-Note: this tape acts as a compression spring for the gears removing backlash.
+> Note: this tape acts as a compression spring for the gears removing backlash.
+
 Fig38
+
+![Fig 38]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig38.png)
+
 Insert YAR rack into YR panel and remove protective layer… press rack into recess to achieve good bond.
+
 Fig 39
+
+![Fig 39]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig39.png)
+
 Select DG gear and 2x 10mm bearings
+
 Fig 40
+
+![Fig 40]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig40.png)
+
 Push fit bearings into DG gear back and front.
+
 Fig 41
+
+![Fig 41]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig41.png)
+
 Assemble gear, offer up to the GH housing and check that it is rotating correctly.
+
 Fig 42
+
+![Fig 42]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig42.png)
+
 Push fit BSC bearing support caps onto rails after inserting through bearing blocks. Offer up the YR panel to machine, engage gears and align all fixing holes and finally 8xM4x25 insert bolts.
-Note: push fit the BSC supports onto the 8mm rails before assembly as these will be a very tight fit. Engage gears first, aligh supports and fit the bolts.
+> Note: push fit the BSC supports onto the 8mm rails before assembly as these will be a very tight fit. Engage gears first, aligh supports and fit the bolts.
+
 Fig 43
+
+![Fig 43]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig43.png)
+
 check operation of gear (moving the YR panel forward and backward) and finaly tighten all bolts. Fit LST toggle.
+
 Fig 44
+
+![Fig 44]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig44.png)
+
 Select 6xM6x50mm bolts nuts and 6x small and large washers, 6xPTFE feet for machine base.
-Note: this should avoid scratching work surface.
+> Note: this should avoid scratching work surface.
+
 Fig 45
+
+![Fig 45]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig45.png)
+
 Fit 6xM6x50mm bolts and nuts through YB and YT. Use a washer top and bottom of machine and assemble finger tight for now.
-Note: the 50mm bolts may protrude through the bottom of the machine further that the PTFE feet. Either reduce the lengr of the bolt or sim[ly add an extra washer on the top of the assembly.
+> Note: the 50mm bolts may protrude through the bottom of the machine further that the PTFE feet. Either reduce the lengr of the bolt or sim[ly add an extra washer on the top of the assembly.
+
 Fig 46
+
+![Fig 46]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig46.png)
+
 Attach PTFE self adhesive feet to the base of machine.
+
 Assembly instructions
 ‘X’ AXIS SECTION
 Fig 47
