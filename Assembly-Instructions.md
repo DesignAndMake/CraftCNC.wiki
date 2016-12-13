@@ -4,7 +4,7 @@
 2. [‘Y’ Axis Section](#y-axis-section)
 3. [‘X’ Axis Section](#x-axis-section)
 4. [‘Z’ Axis Section](#z-axis-section)
-5. [‘Z’ Axis Section](#z-axis-section)
+5. [Machine covers and Dremel Fixture Assembly](#Machine-covers-and-Dremel-Fixture-Assembly)
 6. [Appendix A](#appendix-a)
 7. [Appendix B](#appendix-b)
 8. [Appendix C](#appendix-c)
