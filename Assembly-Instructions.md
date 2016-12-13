@@ -473,16 +473,19 @@ Fig 61
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig61.png)
 
 Position the XT panel to the side of the X axis and thread all cables through and into the ‘Y axis’ enclosure.
+
 Fig 62
 
 ![Fig 62]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig62.png)
+
 Selcect 4 bolts 4xM6x50mm and nuts.
 
 Fig 63
 
 ![Fig 63]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig63.png)
+
 locate the stepper motor into the XB panel and bolt the XT, XB panels together. Using the bolts
 
 Fig 64
