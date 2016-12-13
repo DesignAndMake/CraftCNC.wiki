@@ -184,6 +184,7 @@ Fig 24
 Assemble all sections as image.
 
 Fig 25
+
 ![Fig 25]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig25.png)
 
@@ -205,17 +206,42 @@ Fig 27
 
 > Note: The bearing blocks should be secured only with the 8mm steel rail in situ. This will ensure correct alignment of the bearing blocks.
 
-
 Fig 28
+
+![Fig 28]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig28.png)
+
 Secure blocks both sides and the limit switch using 16xM4x12mm and the 2xM2x19mm.
+
 Fig 29
+
+![Fig 29]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig29.png)
+
 Push fit the YAR gear housing into YT panel ensuring a tight fit.
+
 Fig 30
+
+![Fig 30]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig30.png)
+
 Attach pinion gear to stepper motor and push fit into YB panel ensuring cables are aligned to the back of the machine and the motor sits inside hole. Note: Adjust if needed.
+
 Fig 31
+
+![Fig 31]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig31.png)
+
 Remove motor from bottom YB panel and fit into the YT panel secure motor using 4xM3x15 securing bolts
+
 Fig 32
-Note: ensure that the fixing bolts are no longer than 15mm as any longer will either push out original motor bolts or damage thread. (where indicated)
+
+![Fig 32]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig32.png)
+
+> Note: ensure that the fixing bolts are no longer than 15mm as any longer will either push out original motor bolts or damage thread. (where indicated)
+
+
 Fig 33
 Split the 4 core ribon cable into 2 core and cut length of 600mm , attach 2 spade connectors
 Fig34
