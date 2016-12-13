@@ -1012,7 +1012,7 @@ Install the control software and adjust the machine control files as indicated i
 ### **See appendix C**
 
 #Assembly instructions
-## Machine covers and Dremel Fixture Assembly
+##Machine covers and Dremel Fixture Assembly
 
 Fig 134
 
