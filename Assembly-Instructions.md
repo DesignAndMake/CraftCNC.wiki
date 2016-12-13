@@ -149,12 +149,14 @@ Fig 20
 
 ![Fig 20]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig20.png)
+
 Note: The stop button requires a 5mm recess in either the inner or outer surface of the YF panel. This can be chamfered during assembly with a drill bit or etched in during the laser profiling phase.
 
 Fig21
 
 ![Fig 21]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig21.png)
+
 Insert YM panel into 2 corner supports.
 
 Fig 22
@@ -169,13 +171,16 @@ Fig23
 
 ![Fig 23]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig23.png)
+
 Push fit securing nuts into power socket holder.
 Note 2xM3x20mm are used for power socket and 2xM3x15mm bolts for the USB socket fixture. If longer trim as required.
 
 Fig 24
 
 ![Fig 24]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig24.png)Assemble all sections as image.
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig24.png)
+
+Assemble all sections as image.
 
 Fig 25
 Assemble Y axis top section with limit switch and bearing blocks.
