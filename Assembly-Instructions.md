@@ -4,10 +4,11 @@
 2. [‘Y’ Axis Section](#y-axis-section)
 3. [‘X’ Axis Section](#x-axis-section)
 4. [‘Z’ Axis Section](#z-axis-section)
-5. [Appendix A](#appendix-a)
-6. [Appendix B](#appendix-b)
-7. [Appendix C](#appendix-c)
-8. [Appendix D](#appendix-d)
+5. [‘Z’ Axis Section](#z-axis-section)
+6. [Appendix A](#appendix-a)
+7. [Appendix B](#appendix-b)
+8. [Appendix C](#appendix-c)
+9. [Appendix D](#appendix-d)
 
 ##‘C’ Section Assembly
 Fig1
@@ -1010,14 +1011,24 @@ Fig 133
 Install the control software and adjust the machine control files as indicated in appendix ‘C’.
 ### **See appendix C**
 
-Assembly instructions
-COVERS AND DREMEL FIXTURE ASSEMBLY
+#Assembly instructions
+## Machine covers and Dremel Fixture Assembly
 
 Fig 134
+
+![Fig 132]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig132.png)
+
 After checking the operation of the machine proceed to add the front and back covers
+
 Fig 135
+
+![Fig 132]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig132.png)
+
 Select 2xCSO, 2xCSi panels and PCL, PCR panel clips left and right.
-Note: The holes in the clips rest onto the bolts in the back of the machine and the slit in the centre is to accommodate the cables.
+> Note: The holes in the clips rest onto the bolts in the back of the machine and the slit in the centre is to accommodate the cables.
+
 Fig 136
 Note: in this section a heat gun and gloves will be required to manipulate the Perspex material. It is also possible to make the covers out of thin MDF or hardboard and can be shaped using steam if preferred
 Fig137
