@@ -94,7 +94,8 @@ Insert both panels through the ‘C’ panels.
 Note: this will be a tight fit so all holes must be inline through all ‘C’ panels
 
 Assembly instructions
-‘Y’ AXIS SECTION
+##‘Y’ AXIS SECTION
+
 Fig 17
 ‘Y’ axis assembly
 Fig 18
