@@ -138,3 +138,4 @@ Remove motor from bottom plate and align into YT panel secure GH to motor using 
 
 Position ‘YT’ panel, ensuring the motor slots into YB panel position and the 6 main bolt holes align.
 
+![Fig 34](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig34.png)
