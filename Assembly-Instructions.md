@@ -996,8 +996,7 @@ Fig 132
 
 Reassemble bottom panel and finger tighten nuts.
 > Note: Either at this point or prior It is important to flash the Arduino with the Grbl controller and test the machine operation.
-
-See Appendix B
+### **See Appendix B**
 
 Fig 133
 
@@ -1005,7 +1004,6 @@ Fig 133
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig133.png)
 
 Install the control software and adjust the machine control files as indicated in appendix ‘C’.
-
 ### **See appendix C**
 
 Assembly instructions
