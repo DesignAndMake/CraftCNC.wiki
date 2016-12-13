@@ -98,7 +98,7 @@ Fig13a
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig13a.png)
 
 Insert the 2xM6x30mm bolts and nuts.
-Note: do not fully tighten nuts. It is easier to push the bolts through at this stage and tighten later.
+> Note: do not fully tighten nuts. It is easier to push the bolts through at this stage and tighten later.
 
 Fig 14
 
@@ -120,7 +120,7 @@ Fig 16
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig16.png)
 
 Insert both panels through the ‘C’ panels.
-Note: this will be a tight fit so all holes must be inline through all ‘C’ panels
+> Note: this will be a tight fit so all holes must be inline through all ‘C’ panels
 
 #Assembly instructions
 ##‘Y’ Axis Section
@@ -143,6 +143,7 @@ Fig 19
 
 ![Fig 19]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig19.png)
+
 Push fit ‘YF’ panel into 2 corner supports
 
 Fig 20
@@ -150,7 +151,7 @@ Fig 20
 ![Fig 20]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig20.png)
 
-Note: The stop button requires a 5mm recess in either the inner or outer surface of the YF panel. This can be chamfered during assembly with a drill bit or etched in during the laser profiling phase.
+> Note: The stop button requires a 5mm recess in either the inner or outer surface of the YF panel. This can be chamfered during assembly with a drill bit or etched in during the laser profiling phase.
 
 Fig21
 
@@ -165,7 +166,7 @@ Fig 22
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig22.png)
 
 Insert YBP panel into 2 corner supports. Fit power socket into holder and with USB attach to YBP panel
-Note: the power socket should be mounted with the trminal blocks facing down. This will aid assembly during the electronics stage.
+> Note: the power socket should be mounted with the trminal blocks facing down. This will aid assembly during the electronics stage.
 
 Fig23
 
@@ -173,7 +174,7 @@ Fig23
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig23.png)
 
 Push fit securing nuts into power socket holder.
-Note 2xM3x20mm are used for power socket and 2xM3x15mm bolts for the USB socket fixture. If longer trim as required.
+> Note 2xM3x20mm are used for power socket and 2xM3x15mm bolts for the USB socket fixture. If longer trim as required.
 
 Fig 24
 
@@ -183,14 +184,28 @@ Fig 24
 Assemble all sections as image.
 
 Fig 25
+![Fig 25]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig25.png)
+
 Assemble Y axis top section with limit switch and bearing blocks.
 
 Fig26
+
+![Fig 26]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig26.png)
+
 Select YT panel, 4xbearing blocks, 2x230x8mm steel rails, 4xBSC rail supports, 1x 14 tooth pinion gear, 1xGH gear housing, 1x limit switch and 4x bearing blocks.
 Bolts and washers = 6xM6x50mm, 16xM4x12mm, 2xM2x19mm, 4xM3x15mm.
-Note: 230mm rails can be cut to size from 500mm bar using Dremel grinding tool. The remaining 270mm of bar is used for the X Axis bearing rail.
+> Note: 230mm rails can be cut to size from 500mm bar using Dremel grinding tool. The remaining 270mm of bar is used for the X Axis bearing rail.
+
 Fig 27
-Note: The bearing blocks should be secured only with the 8mm steel rail in situ. This will ensure correct alignment of the bearing blocks.
+
+![Fig 27]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig27.png)
+
+> Note: The bearing blocks should be secured only with the 8mm steel rail in situ. This will ensure correct alignment of the bearing blocks.
+
+
 Fig 28
 Secure blocks both sides and the limit switch using 16xM4x12mm and the 2xM2x19mm.
 Fig 29
