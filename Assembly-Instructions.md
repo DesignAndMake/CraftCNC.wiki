@@ -1371,16 +1371,16 @@ Now refer back to Fig 124 in the electrical assembly instructions
 
 Fig D1
 
-![Fig D1]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_D/Fig%20D1.png)
+![Fig D2]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_D/Fig%20D2.png)
 
 Fit a 3mm mill tool (upside down) into the Dremel chuck. Run a homing sequence for the machine to find the limit switches. Using V Transfer, jog the machine to the centre position stepping 10mm initially and followed by finer adjustments until the 3mm tool passes into the centre hole of the index plate.
 > Note: refer to ‘V Transfer’ Appendix B for set up of the home position.
 
 Fig D2
 
-![Fig D2]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_D/Fig%20D2.png)
+![Fig D1]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_D/Fig%20D1.png)
 
 Loosen the 4 bolts on the index table.
 
