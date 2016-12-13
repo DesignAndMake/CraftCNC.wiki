@@ -344,8 +344,9 @@ Fig 46
 
 Attach PTFE self adhesive feet to the base of machine.
 
-Assembly instructions
-‘X’ AXIS SECTION
+#Assembly instructions
+##‘X’ Axis Section
+
 Fig 47
 Select XB, XT, XF, XBP, XR, XL panel’s.
 4xCS corner supports 4X bearing blocks, 16xM4X12mm bolts and 4xM6x50mm bolts.
