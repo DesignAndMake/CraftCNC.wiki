@@ -439,6 +439,7 @@ Select solderless clip to attach the stepper motors to the ribbon cable.
 > Note: other types of electrical connector can be used to connect the motor to the ribbon cable…see Fig 58a
 
 Fig58a
+
 ![Fig 58a]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig58a.png)
 
