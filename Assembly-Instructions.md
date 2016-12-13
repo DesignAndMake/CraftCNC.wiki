@@ -4,7 +4,10 @@
 2. [‘Y’ Axis Section](#y-axis-section)
 3. [‘X’ Axis Section](#x-axis-section)
 4. [‘Z’ Axis Section](#z-axis-section)
-5. [Appendix D](#appendix-d)
+5. [Appendix A](#appendix-a)
+6. [Appendix B](#appendix-b)
+7. [Appendix C](#appendix-c)
+8. [Appendix D](#appendix-d)
 
 ##‘C’ Section Assembly
 Fig1
