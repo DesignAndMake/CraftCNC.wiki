@@ -1,7 +1,7 @@
 #Assembly instructions: D1 CNC
 
 1. [‘C’ Section Assembly](#c-section-assembly)
-2. [‘Y’ AXIS SECTION](#y-axis-section)
+2. [‘Y’ Axis Section](#y-axis-section)
 3. [Appendix D](#appendix-d)
 
 ##‘C’ Section Assembly
@@ -94,7 +94,7 @@ Insert both panels through the ‘C’ panels.
 Note: this will be a tight fit so all holes must be inline through all ‘C’ panels
 
 #Assembly instructions
-##‘Y’ AXIS SECTION
+##‘Y’ Axis Section
 
 Fig 17
 ‘Y’ axis assembly
