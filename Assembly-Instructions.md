@@ -555,15 +555,40 @@ Fig 72
 Fit LST limit switch toggle.
 
 Fig73
+
+![Fig 73]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig73.png)
+
 Select IP1, IP2 and index table panels and 4xM6x20mm bolts washers and nuts, 22xM3 nuts only.
+
 Fig 74
+
+![Fig 74]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig74.png)
+
 Align the IP1 panel on top of XR panel, ensure that it is seated corectly.
+
 Fig 75
+
+![Fig 75]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig75.png)
+
 Align IP2 panel ontop of IP1 panel. Insert 22xM3 nuts into the corresponding hexagonal holes.
+
 Fig76
+
+![Fig 76]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig76.png)
+
 Align index plate and secure with the 4xM6x 20mm.
+
 Fig 77
-Note: When all panels of the index panles are secured with the M6 bolts ensure the nuts are aligned parallel to the edge of machine table to avoid collision with bearing blocks. If the nuts make contact with bearing blocks before the limit switch toggle the limit switch will not operate.
+
+![Fig 77]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig77.png)
+
+> Note: When all panels of the index panles are secured with the M6 bolts ensure the nuts are aligned parallel to the edge of machine table to avoid collision with bearing blocks. If the nuts make contact with bearing blocks before the limit switch toggle the limit switch will not operate.
+
 Assembly instructions
 ‘Z’ AXIS SECTION
 Fig78
