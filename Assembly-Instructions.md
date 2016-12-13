@@ -15,9 +15,14 @@ Select ZASL and ZASR z axis supports
 
 Select OP and CP panels
 
-Fig 3
+![Fig 3]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig3.png)
+
 Insert M6 hexagonal nuts into left and right Z axis supports
-Fig 4
+
+![Fig 4]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig4.png)
+
 Insert the nuts until they are flush with the inside surface.
 Fig 5
 Using an M6 70mm bolt slightly engage the thread and between vice jaws or using a mallet apply some pressure to secure the nuts into position.
