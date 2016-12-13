@@ -1330,9 +1330,17 @@ Tighten the 4 bolts on the X axis index table.
 #G Shield PCB and 8pin connector instructions
 
 Fig A1
+
+https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A1.png
+
 Select the 8 pin 0.1 connector and the Grbl G shield PCB.
+
 Fig A2
+
+https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A2.png
+
 Push fit the 8-pin terminal connector into the PCB as the photo.
+
 Fig A3
 Note: Ensure the terminal connections for the cable are facing inwards
 Fig A4
