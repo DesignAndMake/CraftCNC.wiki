@@ -3,6 +3,7 @@
 1. [‘C’ Section Assembly](#c-section-assembly)
 2. [‘Y’ Axis Section](#y-axis-section)
 3. [Appendix D](#appendix-d)
+4. [‘X’ Axis Section](#x-axis-section)
 
 ##‘C’ Section Assembly
 Fig1
