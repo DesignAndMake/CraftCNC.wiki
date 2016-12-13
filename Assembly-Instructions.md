@@ -763,37 +763,107 @@ Fig 100
 Tighten bolts and check operation of the ballscrew on the Z axis by hand turning the ball screw.
 
 Fig101
+
+![Fig 101]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig101.png)
+
 From the back of the machine ensure that the limit switch clicks when the machine is in the full home position in Z.
+
 Fig 102
+
+![Fig 102]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig102.png)
+
 Push fit the M3 nuts into the back of the DTBA fixture, screw in the M3 bolts and push adjuster into the DTBB fixture.
-Note: this will allow fine adjustment of the Dremel when mounted so that it can be aligned vertical to the machining plane.
+> Note: this will allow fine adjustment of the Dremel when mounted so that it can be aligned vertical to the machining plane.
+
 Fig 103
+
+![Fig 103]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig103.png)
+
 View of assembled Z axis
+
 Fig 104
+
+![Fig 104]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig104.png)
+
 Select 2x8x150mm rails, 4xBSC supports and 8xM4x25mm bolts and nuts.
-Note: the rails are to be cut using the Dremel grinder to 150mm from a 500mm rail.
+> Note: the rails are to be cut using the Dremel grinder to 150mm from a 500mm rail.
+
 Fig 105
+
+![Fig 105]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig105.png)
+
 Push fit the BSC supports onto rails after inserting the rails through the bearings. Align the BSC’s and secure with the bolts.
-Note: push fit the BSC supports onto the 8mm rails before assembly as these will be a very tight fit. Alighn supports and fit the bolts.
+> Note: push fit the BSC supports onto the 8mm rails before assembly as these will be a very tight fit. Alighn supports and fit the bolts.
+
 Fig 106
-Note: check there is free movement of the rails and only tighten top caps when ‘Z’ travel is fully down, and bottom caps when ‘Z’ travel is fully up.
+
+![Fig 106]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig106.png)
+
+> Note: check there is free movement of the rails and only tighten top caps when ‘Z’ travel is fully down, and bottom caps when ‘Z’ travel is fully up.
+
 Fig107
+
+![Fig 107]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig107.png)
+
 Select Vi, VO vacuum fixtures, 3xM3x19mm bolts and nuts with 6 small washers.
+
 Fig 108
+
+![Fig 108]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig108.png)
+
 Insert the 2 vacuum tubes and secure Vi and VO to the central panel of the machine.
-Note: vacuum tube may need to be trimmed in length at a later stage.
+> Note: vacuum tube may need to be trimmed in length at a later stage.
+
 Fig 109
-Note: Insert the vacuum fixture first and then attach the 3 bolts.
+
+![Fig 109]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig109.png)
+
+> Note: Insert the vacuum fixture first and then attach the 3 bolts.
+
 Fig 110
+
+![Fig 110]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig110.png)
+
 Select 4 core cable 600mm and attach to Z axis stepper motor.
+
 Fig 111
-Note: if the motor already comes with a plugin cable then just connect to the motor and pass the cable through the machine to the base YB panel. Otherwise connect the cable with the relevant connectors.
+
+![Fig 111]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig111.png)
+
+> Note: if the motor already comes with a plugin cable then just connect to the motor and pass the cable through the machine to the base YB panel. Otherwise connect the cable with the relevant connectors.
+
 Fig 112
+
+![Fig 112]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig112.png)
+
 Select 2x290x8mm threaded rod, 4 large washers, and 4xM8 domed nuts.
+
 Fig113
+
+![Fig 113]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig113.png)
+
 Insert the threaded bar through the machine, fit the washers and bolts and tighten.
+
 Fig 114
-Note: only finger tight for the time being.
+
+![Fig 114]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig114.png)
+
+> Note: only finger tight for the time being.
+
 Assembly instructions
 ELECTRONICS ASSEMBLY
 Fig 115
