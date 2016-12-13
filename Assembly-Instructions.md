@@ -45,13 +45,20 @@ Position the support on a desk and push the panels into the 10mm slots within th
 
 Repeat the process for the other’ C’ side section.
 
-Fig 9
+![Fig 9]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig9.png)
+
 Select 3mm inner ‘C’ panels (CSPi, CSPO and OSP)
 Note: CSPi and CSPO panels slot either side of main CP panel.
-Fig 10
+
+![Fig 10]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig10.png)
 Push panels into place as image
-Fig 11
+
+![Fig 11]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig11.png)
 Align all holes in panels as Fig 12,13
+
 Fig 12
 Fig 13
 Fig13a
