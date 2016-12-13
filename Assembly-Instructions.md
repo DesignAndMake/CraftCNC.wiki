@@ -1,7 +1,7 @@
 #Assembly instructions: D1 CNC
 
 1. [‘C’ Section Assembly](#c-section-assembly)
-2. [‘Y’ Axis Assembly](#‘Y’-AXIS-SECTION)
+2. [‘Y’ Axis Assembly](#Y-AXIS-SECTION)
 3. [Appendix D](#appendix-d)
 
 ##‘C’ Section Assembly
