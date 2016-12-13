@@ -13,7 +13,7 @@ Select ZASL and ZASR z axis supports
 
 Select OP and CP panels
 
-![Fig 3](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/fig%203.png)
+![Fig 3](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig3.png)
 
 Insert M6 hexagonal nuts into left and right Z axis supports.
 
