@@ -47,7 +47,6 @@ Repeat the process for the other’ C’ side section.
 
 ![Fig 9]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig9.png)
-
 Select 3mm inner ‘C’ panels (CSPi, CSPO and OSP)
 > Note: CSPi and CSPO panels slot either side of main CP panel.
 
