@@ -13,17 +13,17 @@
 ![Fig 2]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig2.png)
 
-Select OP and CP panels
+Fig 2 Select OP and CP panels
 
 ![Fig 3]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig3.png)
 
-Insert M6 hexagonal nuts into left and right Z axis supports
+Fig 3 Insert M6 hexagonal nuts into left and right Z axis supports
 
 ![Fig 4]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig4.png)
 
-Insert the nuts until they are flush with the inside surface.
+Fig 4 Insert the nuts until they are flush with the inside surface.
 
 ![Fig 5]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig5.png)
