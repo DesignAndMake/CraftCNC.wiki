@@ -5,10 +5,10 @@
 3. [Appendix D](#appendix-d)
 
 ##‘C’ Section Assembly
-
+Fig1
 ![Fig 1](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig1.png)
 
- Fig1 Select ZASL and ZASR z axis supports
+Select ZASL and ZASR z axis supports
 
 ![Fig 2]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig2.png)
