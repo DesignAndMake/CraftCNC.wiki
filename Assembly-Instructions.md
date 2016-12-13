@@ -1016,15 +1016,15 @@ Install the control software and adjust the machine control files as indicated i
 
 Fig 134
 
-![Fig 132]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig132.png)
+![Fig 134]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig134.png)
 
 After checking the operation of the machine proceed to add the front and back covers
 
 Fig 135
 
-![Fig 132]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig132.png)
+![Fig 135]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig135.png)
 
 Select 2xCSO, 2xCSi panels and PCL, PCR panel clips left and right.
 > Note: The holes in the clips rest onto the bolts in the back of the machine and the slit in the centre is to accommodate the cables.
