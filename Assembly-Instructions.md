@@ -1366,20 +1366,45 @@ Now refer back to Fig 124 in the electrical assembly instructions
 
 #Assembly instructions
 ##Appendix D
-INDEX TABLE ALIGNMENT.
-Note: Before starting this section refer to fig 161 to 163 in the main assembly instructions and then continue with this section.
+#Index Table Alignment.
+> Note: Before starting this section refer to fig 161 to 163 in the main assembly instructions and then continue with this section.
+
 Fig D1
+
+![Fig D1]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_D/Fig%20D1.png)
+
 Fit a 3mm mill tool (upside down) into the Dremel chuck. Run a homing sequence for the machine to find the limit switches. Using V Transfer, jog the machine to the centre position stepping 10mm initially and followed by finer adjustments until the 3mm tool passes into the centre hole of the index plate.
-Note: refer to ‘V Transfer’ Appendix B for set up of the home position.
+> Note: refer to ‘V Transfer’ Appendix B for set up of the home position.
+
 Fig D2
+
+![Fig D2]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_D/Fig%20D2.png)
+
 Loosen the 4 bolts on the index table.
+
 Fig D3
+
+![Fig D3]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_D/Fig%20D3.png)
+
 Jog the tool up in Z and out of the centre hole. Jog the machine left, to the 80mm hole on the index plate. Now jog the Z axis down until the tool passes into the hole.
-Note: the table will need to be gently manoeuvred into position for this to happen.
+> Note: the table will need to be gently manoeuvred into position for this to happen.
+
 Fig D4
+
+![Fig D4]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_D/Fig%20D4.png)
+
 Jog the Z axis up and out of the hole and jog the machine along the X axis to the right until the 80mm mark on the index plate. Jog the Z axis down until it passes into the hole.
-Note: the table will need to be gently manoeuvred into position for this to happen. This process should be repeated until the tool passes into each 80mm location without the need to alter the index table.
+> Note: the table will need to be gently manoeuvred into position for this to happen. This process should be repeated until the tool passes into each 80mm location without the need to alter the index table.
+
 Fig D5
+
+![Fig D5]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_D/Fig%20D5.png)
+
 Carefully tighten the 4 bolts on the index table.
-Note: ensure the nut does not impede the bearing blocks see Fig 77
+> Note: ensure the nut does not impede the bearing blocks see Fig 77
 The finished machine.
