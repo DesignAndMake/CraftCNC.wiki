@@ -9,7 +9,7 @@
 
 Select ZASL and ZASR z axis supports
 
-![Fig 2](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/fig%202.png)
+![Fig 2](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig2.png)
 
 Select OP and CP panels
 
