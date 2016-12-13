@@ -1336,30 +1336,30 @@ Select the 8 pin 0.1 connector and the Grbl G shield PCB.
 
 Fig A2
 
-![Fig A1]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A1.png)
+![Fig A2]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A2.png)
 
 Push fit the 8-pin terminal connector into the PCB as the photo.
 
 Fig A3
 
-![Fig A1]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A1.png)
+![Fig A3]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A3.png)
 
 Note: Ensure the terminal connections for the cable are facing inwards
 
 Fig A4
 
-![Fig A1]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A1.png)
+![Fig A4]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A4.png)
 
 Using a soldering iron solder the connections to the PCB board.
 > Note: ensure that the solder does not spill onto neighbouring contact points as this will damage the PCB and it will not operate correctly.
 
 Fig A5
 
-![Fig A1]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A1.png)
+![Fig A5]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A5.png)
 
 Check solder joints are good and that there are no dry joints, as these could impede the correct workings of the PCB.
 Now refer back to Fig 124 in the electrical assembly instructions
