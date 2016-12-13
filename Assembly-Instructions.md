@@ -438,7 +438,7 @@ Fig A5
 Check solder joints are good and that there are no dry joints, as these could impede the correct workings of the PCB.
 Now refer back to Fig 124 in the electrical assembly instructions
 Assembly instructions
-Appendix D
+##Appendix D
 INDEX TABLE ALIGNMENT.
 Note: Before starting this section refer to fig 161 to 163 in the main assembly instructions and then continue with this section.
 Fig D1
