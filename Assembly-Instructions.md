@@ -1030,96 +1030,300 @@ Select 2xCSO, 2xCSi panels and PCL, PCR panel clips left and right.
 > Note: The holes in the clips rest onto the bolts in the back of the machine and the slit in the centre is to accommodate the cables.
 
 Fig 136
-Note: in this section a heat gun and gloves will be required to manipulate the Perspex material. It is also possible to make the covers out of thin MDF or hardboard and can be shaped using steam if preferred
+
+![Fig 136]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig136.png)
+
+> Note: in this section a heat gun and gloves will be required to manipulate the Perspex material. It is also possible to make the covers out of thin MDF or hardboard and can be shaped using steam if preferred
+
 Fig137
+
+
+![Fig 137]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig137.png)
+
 Apply the heat to the CSi panel. The Perspex needs to be heated until the material takes on a toffee type consistency as this will help when positioning the material.
-Note: Important when heating the material that this is done in a well-ventilated area with extraction.
+> Note: Important when heating the material that this is done in a well-ventilated area with extraction.
+
 Fig 138
+
+
+![Fig 138]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig138.png)
+
 There are recesses top and bottom of ZASR and ZASL supports to accommodate the CSO and CSi covers to slot into.
+
 Fig 139
+
+![Fig 139]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig139.png)
+
 Manipulate the material into the recess at the top of the ZASL/R ‘Z’ axis supports first and then hold the Perspex inside the recess of the side panels too until the material starts to cool and take on shape.
-Note: Gloves will be required to position the material due to the absorbed heat.
+> Note: Gloves will be required to position the material due to the absorbed heat.
+
 Fig 140
+
+![Fig 140]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig140.png)
+
 Insert PCL clip while the Perspex is hot as this should help to hold the material in position while cooling.
-Note: it will be necessary to hold the PCR or PCL clip in position from the back of the machine while the Perspex is cooling.
+> Note: it will be necessary to hold the PCR or PCL clip in position from the back of the machine while the Perspex is cooling.
+
 Fig141
+
+![Fig 141]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig141.png)
 Heat the CSO outer panel to the same consistency.
+
 Fig 142
+
+![Fig 142]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig142.png)
+
 Fit the outer panel and hold in position while Perspex is cooling.
+
 Fig 143
+
+![Fig 143]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig143.png)
+
 Attach the clip so that it is engaged on the inner and outer covers as this will help shape of the covers while cooling.
+
 Fig 144
-Remove panel again from the machine, after it has acquired the general shape, and re heat the centre section of panel. As the panel profile lowers due to the heat, remove from the heat and place on flat surface to cool.
-Note: When cooled, this will allow a small spring/tension to the material that will help hold covers in situ when assembled using the cover clips.
+
+![Fig 144]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig144.png)
+
+Remove panel again from the machine, after it has acquired the general shape, and re heat the centre section of panel. As 
+the panel profile lowers due to the heat, remove from the heat and place on flat surface to cool.
+> Note: When cooled, this will allow a small spring/tension to the material that will help hold covers in situ when assembled using the cover clips.
+
 Fig 145
+
+![Fig 145]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig145.png)
+
 Insert PCR clip after positioning the covers into ZASL recess.
-Note: the clip should be inserted from the front of the machine so as not to damage cabling.
+> Note: the clip should be inserted from the front of the machine so as not to damage cabling.
+
 Fig146
+
+![Fig 146]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig146.png)
+
 Repeat the process for both sides.
+
 Fig147
+
+![Fig 147]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig147.png)
+
 Select CCO, CCi panels.
+
 Fig148
+
+![Fig 148]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig148.png)
+
 Heat the inner panel to the same consistency as previously discussed. See Fig 140
+
 Fig149
+
+![Fig 149]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig149.png)
+
 Insert centre CCi panel into recesses in ZASL & ZASR supports
+
 Fig 150
+
+![Fig 150]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig150.png)
+
 Hold the material in situ while cooling and ensure a good fit ZASL & ZASR support recesses and around the side panel recesses. This is important as there isn’t a clip to keep this panel in position after the construction phase.
+
 Fig 151
+
+![Fig 151]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig151.png)
+
 Remove panel from the machine, after it has acquired the correct shape, and re heat the centre section. As the panel profile lowers due to the heat, remove from the heat and place on flat surface to cool.
-Note: When cooled, this will allow a small spring/tension to the material that will hold cover in situ when reassembled. It is important for the centre section to spring into position especially as there are no cover clips to hold this panel in place.
+> Note: When cooled, this will allow a small spring/tension to the material that will hold cover in situ when reassembled. 
+It is important for the centre section to spring into position especially as there are no cover clips to hold this panel in place.
+
 Fig 152
+
+![Fig 152]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig152.png)
+
 Heat CCO inner panel to the same consistency.
+
 Fig153
+
+![Fig 153]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig153.png)
+
 After heating the panel to the required consistency, push the CCO panel into position. Hold while cooling.
 Fig 154
-#
+
+![Fig 154]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig154.png)
+
 Fit the panel and push through the 2xM6x70mm bolts, add 2x large washers and tighten the nuts. Finger tight only for now.
+
 Fig155
+
+![Fig 155]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig155.png)
+
 Select SPF, SPB and 2x SPS panels and 2xSGS, SGSR and SGSL corner supports.
+
 Fig 156
+
+![Fig 156]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig156.png)
+
 Slightly slacken the 4xM6X20mm bolts on the index table.
+
 Fig 157
+
+![Fig 157]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig157.png)
+
 Clip the SPF panel to the front, the SPB panel to the back and the two side panels to the corner supports. This is to test the fit of the panels before assembly.
+
 Fig 158
+
+![Fig 158]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig158.png)
+
 Clip the corner supports to the machine using the small recess in the base of the support.
+
 Fig 159
+
+![Fig 159]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig159.png)
+
 Push fit supports and attach the panels.
+
 Fig160
+
+![Fig 160]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig160.png)
+
 Push fit the 2xSGS supports to the front of the table and SGSR and SGSL to the rear of the table (left and right).
+
 Fig 161
+
+![Fig 161]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig161.png)
+
 Select 4xM3x12mm bolts
-Note: The 4 small bolts should alight the index plate correctly. This will align the top panel holes with the inlayed nuts layer ensuring future location fixing points are in position.
+> Note: The 4 small bolts should alight the index plate correctly. This will align the top panel holes with the inlayed nuts layer ensuring future location fixing points are in position.
+
 Fig 162
+
+![Fig 162]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig162.png)
+
+
 Insert the 4 bolts into the last nut fixing on the index table machine bed: north, south, east and west.
-Note: Only 7mm depth is available for the bolt so do not fully tighten otherwise this will distort the index table.
+> Note: Only 7mm depth is available for the bolt so do not fully tighten otherwise this will distort the index table.
+
 Fig163
+
+
+![Fig 163]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig163.png)
+
 With the small bolts in position and the safety panels and supports clipped in, re-tighten the 4xM6 bolts on the index table.
 Also, when tightening the 4xM6 bolts. See Fig 77 for alignment information.
+
 Fig164
+
+![Fig 164]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig164.png)
+
 Select the Dremel tool, DTBF bracket and 2xM4x40mm bolts.
+
 Fig165
+
+![Fig 165]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig165.png)
+
 Unscrew the plastic nut from the bottom of the Dremel. Insert the Dremel into DBB bracket and re-attach the plastic nut.
+
 Fig 166
+
+![Fig 166]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig166.png)
+
 Check the position of the DTBA top bracket adjuster. Remove the Dremel again and adjust the small bolts
+
 Fig 167
+
+![Fig 167]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig167.png)
+
 Adjust until the fixture until it is in the correct position to support the top of the Dremel.
+
 Fig168
+
+![Fig 168]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig168.png)
+
 Re-fit the Dremel and re-attach the plastic nut again checking the plastic nut is secure.
+
 Fig169
+
+![Fig 169]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig169.png)
+
 Finally attach DTBF clamp using the 2xM4x40mm bolts, to secure the Dremel.
+
 Fig170
+
+![Fig 170]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig170.png)
+
 Select the ZK Z axis knob and attach to the top of the ball screw.
+
 Fig171
+
+![Fig 171]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig171.png)
+
 Apply gorilla glue to the ZB knob and leave for the required time to ensure good adhesion.
+
 Fig 172
+
+![Fig 172]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig172.png)
+
 Tighten the 6 base bolts.
-Note: do not overtighten
+> Note: do not overtighten
+
 Fig 173
+
+![Fig 173]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig173.png)
+
 Tighten the 4x side nuts of the threaded bar and the 2xtop bolts of the Z axis.
+
 Fig 174
+
+![Fig 174]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig174.png)
+
 Tighten the 4 ‘Y’ axis bolts.
+
 Fig 175
+
+![Fig 175]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig175.png)
+
 Tighten the 4 bolts on the X axis index table.
+
+
 Assembly instructions
 Appendix A
 G Shield PCB and 8pin connector instructions
