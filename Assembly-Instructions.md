@@ -898,10 +898,10 @@ Fig 114
 ![Fig 114]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig114.png)
 
-> Note: only finger tight for the time being.
+> Note: tighten nuts only finger tight for the time being.
 
 #Assembly instructions
-##‘X’ Electronics Section
+##Electronics Section
 
 Fig 115
 
