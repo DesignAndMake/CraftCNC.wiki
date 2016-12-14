@@ -1,6 +1,6 @@
 Download and print the STL files
 
-1. [‘C’ Section Assembly](#c-section-assembly)
+1. [BSC bearing support caps](#BSC-bearing-support-caps)
 2. [‘Y’ Axis Section](#y-axis-section)
 3. [‘X’ Axis Section](#x-axis-section)
 4. [‘Z’ Axis Section](#z-axis-section)
@@ -20,4 +20,4 @@ BSC bearing support caps
 ![BSC%20bearing%20support%20caps]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/BSC%20bearing%20support%20caps.PNG?raw=true)
 
-Quqntity 12
+Quantity 12
