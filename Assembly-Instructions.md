@@ -369,7 +369,9 @@ Fig 46
 Attach PTFE self adhesive feet to the base of machine.
 
 #Assembly instructions 
-(https://github.com/DesignAndMake/CraftCNC/wiki/Assembly-Instructions)
+[Back to top]
+(#Assembly instructions: D1 CNC)
+#Assembly instructions: D1 CNC
 ##‘X’ Axis Section
 ###Exploded View
 
