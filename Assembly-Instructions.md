@@ -10,10 +10,12 @@
 8. [Appendix C](#appendix-c)
 9. [Appendix D](#appendix-d)
 
-##‘C’ Section Assembly
+Front Cover
 
 ![front%20cover]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/front%20cover.png?raw=true)
+
+##‘C’ Section Assembly
 
 Fig1
 
