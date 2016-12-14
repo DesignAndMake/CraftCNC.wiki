@@ -8,6 +8,9 @@
 [Download dfx 10mm sheet 1]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%2010mm%20sheet/D1%2010MM%20Material%20layer1.dxf)
 
+![right%20mouse%20click]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%2010mm%20sheet/right%20mouse%20click.PNG)
+
 ![A/10mm%20sheet1]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%2010mm%20sheet/10mm%20sheet1.PNG)
 
