@@ -1,4 +1,4 @@
-* Download and print the STL images [STL-Images](https://github.com/DesignAndMake/CraftCNC/wiki/STL-Images)
+* Back to STL images [STL-Images](https://github.com/DesignAndMake/CraftCNC/wiki/STL-Images)
 
 #Download STL files
 
