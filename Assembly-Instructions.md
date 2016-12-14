@@ -20,6 +20,8 @@ Front Cover
 ![c%20panels%201]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/c%20panels%201.png?raw=true)
 
+#Exploded View
+
 Fig1
 
 ![Fig 1](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig1.png)
