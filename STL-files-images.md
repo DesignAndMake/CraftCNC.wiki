@@ -1,16 +1,9 @@
 Download and print the STL files
 
 1. [BSC bearing support caps](#bsc-bearing-support-caps)
-2. [‘Y’ Axis Section](#y-axis-section)
-3. [‘X’ Axis Section](#x-axis-section)
-4. [‘Z’ Axis Section](#z-axis-section)
+
 5. [Machine Covers And Dremel Fixture Assembly](#machine-covers-and-dremel-fixture-assembly)
 6. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
-7. [Appendix B](#appendix-b) 'Flash Arduino with the Grbl controller'
-8. [Appendix C](#appendix-c) 'Install 'V-Transfer' control software'
-9. [Appendix D](#appendix-d) 'Index Table Alignment'.
-
-Front Cover
 
 
 ##STL meshes
