@@ -370,13 +370,16 @@ Attach PTFE self adhesive feet to the base of machine.
 ##‘X’ Axis Section
 ###Exploded View
 
-![x%20axis%20]
+![x%20axis%201]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/x%20axis%201.png?raw=true)
+![x%20axis%202]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/x%20axis%202.png?raw=true)
 
 Fig 47
 
-![Fig 45]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig45.png)
+![Fig 47]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig47.png)
+
 Select XB, XT, XF, XBP, XR, XL panel’s.
 4xCS corner supports 4X bearing blocks, 16xM4X12mm bolts and 4xM6x50mm bolts.
 
