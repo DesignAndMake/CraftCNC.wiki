@@ -476,12 +476,10 @@ Fig58a
 
 Fig 59
 
-
 ![Fig 59]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig59.png)
 
 > Note: if using the clip type of connector (as in Fig 58), only remove a small section of the insulation to expose the electrical cable. This enables the cables to be clipped under the electrode. Ensure the plastic retaining clip is firmly clamped together so the cables can’t escape. Check again with the multimeter after assembly ensuring correct connection.
-
 
 
 Fig 60
@@ -970,8 +968,7 @@ Fig 123
 ![Fig 123]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig123.png)
 
-Note: Make and fit PCB board.
-> For construction details, please see appendix A.
+>Note: Make and fit PCB board...For construction details, please see appendix A.
 
 Fig 124
 
@@ -1091,7 +1088,6 @@ Apply the heat to the CSi panel. The Perspex needs to be heated until the materi
 > Note: Important when heating the material that this is done in a well-ventilated area with extraction.
 
 Fig 138
-
 
 ![Fig 138]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig138.png)
@@ -1277,7 +1273,6 @@ Insert the 4 bolts into the last nut fixing on the index table machine bed: nort
 > Note: Only 7mm depth is available for the bolt so do not fully tighten otherwise this will distort the index table.
 
 Fig163
-
 
 ![Fig 163]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig163.png)
