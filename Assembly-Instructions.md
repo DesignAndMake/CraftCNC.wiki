@@ -1052,6 +1052,12 @@ Install the control software and adjust the machine control files as indicated i
 
 #Assembly instructions
 ##Machine Covers And Dremel Fixture Assembly
+###Exploded View
+![back%20covers%201]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/back%20covers%201.png?raw=true)
+###Exploded View
+![back%20covers%202]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/back%20covers%202.png?raw=true)
 
 Fig 134
 
