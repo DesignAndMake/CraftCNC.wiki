@@ -1,5 +1,5 @@
 
-* Go to complete [STL files download page](https://github.com/DesignAndMake/CraftCNC/wiki/STL-files)
+* Go to [STL files download page](https://github.com/DesignAndMake/CraftCNC/wiki/STL-files)
 
 * View and download indinidual STL files...see below for more details.
 
