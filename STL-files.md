@@ -1,8 +1,7 @@
 Download and print the STL files
 
 1. [BSC bearing support caps](#bsc-bearing-support-caps)
-
-5. [Machine Covers And Dremel Fixture Assembly](#machine-covers-and-dremel-fixture-assembly)
+2. [CB Circuit Board Holder](#CB-Circuit-Board-Holder)
 6. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
 
 
