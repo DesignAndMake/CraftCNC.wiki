@@ -68,7 +68,7 @@ Quantity 12
 ![CS%20corner%20supports]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CS%20corner%20supports.PNG)
 
-CS Corner Supports
+##CS Corner Supports
 
 Quantity 12
 
