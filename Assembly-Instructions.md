@@ -369,7 +369,9 @@ Fig 46
 Attach PTFE self adhesive feet to the base of machine.
 
 #Assembly instructions 
+
 1. [‘C’ Section Assembly](#c-section-assembly)
+
 ##‘X’ Axis Section
 ###Exploded View
 
