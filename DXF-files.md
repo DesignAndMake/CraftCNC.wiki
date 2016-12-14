@@ -1,8 +1,6 @@
 
 #Download DXF files
 
-##Link to all DXF files.
-
 * [Download all DXF](https://github.com/DesignAndMake/CraftCNC/tree/master/CraftCNC_D1/Hardware/DXF%20infromation)
 
 * [Download dfx 10mm sheet 1]
