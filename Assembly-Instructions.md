@@ -908,6 +908,9 @@ Fig 114
 > Note: tighten nuts only finger tight for the time being.
 
 #Assembly instructions
+
+[back to top](#c-section-assembly)
+
 ##Electronics Section
 ###Exploded View
 
@@ -1057,6 +1060,9 @@ Install the control software and adjust the machine control files as indicated i
 ### **See appendix C**
 
 #Assembly instructions
+
+[back to top](#c-section-assembly)
+
 ##Machine Covers And Dremel Fixture Assembly
 ###Exploded View
 ![back%20covers%201]
@@ -1375,6 +1381,9 @@ Fig 175
 Tighten the 4 bolts on the X axis index table.
 
 #Assembly Instructions
+
+[back to top](#c-section-assembly)
+
 ##Appendix A
 #G Shield PCB and 8pin connector instructions
 
@@ -1414,6 +1423,9 @@ Check solder joints are good and that there are no dry joints, as these could im
 Now refer back to Fig 124 in the electrical assembly instructions
 
 #Assembly instructions
+
+[back to top](#c-section-assembly)
+
 ##Appendix D
 #Index Table Alignment.
 > Note: Before starting this section refer to fig 161 to 163 in the main assembly instructions and then continue with this section.
@@ -1458,6 +1470,8 @@ Carefully tighten the 4 bolts on the index table.
 > Note: ensure the nut does not impede the bearing blocks see Fig 77
 
 #The finished machine.
+
+[back to top](#c-section-assembly)
 
 ![last%20page]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/last%20page.png?raw=true)
