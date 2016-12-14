@@ -140,6 +140,11 @@ Insert both panels through the ‘C’ panels.
 #Assembly instructions
 ##‘Y’ Axis Section
 
+![y%20axis%201]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/y%20axis%201.png?raw=true)
+![y%20axis%202]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/y%20axis%202.png?raw=true)
+
 Fig 17
 
 ![Fig 17]
@@ -147,10 +152,6 @@ Fig 17
 
 ‘Y’ axis assembly
 
-![y%20axis%201]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/y%20axis%201.png?raw=true)
-![y%20axis%202]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/y%20axis%202.png?raw=true)
 Fig 18
 
 ![Fig 18]
