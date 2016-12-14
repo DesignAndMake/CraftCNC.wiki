@@ -194,35 +194,15 @@ Quantity 1
 
 ##ZBSH z axis ball screw holder
 
-Quantity 12
+Quantity 1
 
 ![ZBSH%20z%20axis%20ball%20screw%20holder]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/ZBSH%20z%20axis%20ball%20screw%20holder.PNG)
 
 ##ZK Z axis knob
 
-Quantity 12
+Quantity 1
 
 ![ZK%20Z%20axis%20knob]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/ZK%20Z%20axis%20knob.PNG)
 
-CS Corner Supports
-
-Quantity 12
-
-![CS%20corner%20supports]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CS%20corner%20supports.PNG)
-
-CS Corner Supports
-
-Quantity 12
-
-![CS%20corner%20supports]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CS%20corner%20supports.PNG)
-
-CS Corner Supports
-
-Quantity 12
-
-![CS%20corner%20supports]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CS%20corner%20supports.PNG)
