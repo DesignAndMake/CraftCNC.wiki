@@ -45,6 +45,8 @@ Quantity 12
 
 ##CB Circuit Board Holder
 
+[CB%20circuit%20board%20holder.stl](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/CB%20circuit%20board%20holder.stl)
+
 Quantity 1
 
 ![CB%20circuit%20board%20holder]
