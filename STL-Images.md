@@ -5,7 +5,14 @@
 2. [CB Circuit Board Holder](#cb-circuit-board-holder)
 3. [CS Corner Supports](#cs-corner-supports)
 4. [DBB Dremel Bottom Bracket](#dbb-dremel-bottom-bracket)
-6. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
+5. [ADG Drive gear 58 tooth gear and 22 gear](#dg-drive-gear-58-tooth-gear-and-22-gear)
+6. [DTBA dremel holder top bracket adjuster](#dtba-dremel-holder-top-bracket-adjuster)
+7. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
+8. [DBB Dremel Bottom Bracket](#dbb-dremel-bottom-bracket)
+9. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
+
+10. [DBB Dremel Bottom Bracket](#dbb-dremel-bottom-bracket)
+11. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
 
 
 ##STL meshes
@@ -40,7 +47,7 @@ Quantity 1
 ![DBB%20Dremel%20bottom%20bracket]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/DBB%20Dremel%20bottom%20bracket.PNG)
 
-##DG Drive gear(58 tooth gear and 22 gear)
+##DG Drive gear 58 tooth gear and 22 gear
 
 Quantity 2
 
