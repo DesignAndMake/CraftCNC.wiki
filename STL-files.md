@@ -12,8 +12,6 @@ Download and print the STL files
 
 Front Cover
 
-![front%20cover]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/front%20cover.png?raw=true)
 
 ##‘C’ Section Assembly
 ###Exploded View
