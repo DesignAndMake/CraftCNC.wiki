@@ -622,6 +622,12 @@ Fig 77
 
 #Assembly instructions
 ##‘Z’ Axis Section
+###Exploded View
+![z%20axis%201]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/z%20axis%201.png?raw=true)
+###Exploded View
+![z%20axis%202]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/z%20axis%202.png?raw=true)
 
 Fig78
 
