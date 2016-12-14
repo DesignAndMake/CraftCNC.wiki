@@ -1451,6 +1451,5 @@ Carefully tighten the 4 bolts on the index table.
 #The finished machine.
 
 ![last%20page]
-
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/last%20page.png?raw=true)
 
