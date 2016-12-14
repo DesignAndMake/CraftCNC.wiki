@@ -2,7 +2,7 @@
 
 If you want to build your own machine follow these steps:
 
-* Download and print the STL files
+* Download and print the STL files [STL files](https://github.com/DesignAndMake/CraftCNC/wiki/STL-files)
 * Download and laser cut the DXF files
 * Follow the [Assembly Instructions](https://github.com/DesignAndMake/CraftCNC/wiki/Assembly-Instructions)
 * Download and install the control software
