@@ -3,7 +3,7 @@
 
 1. [BSC bearing support caps](#bsc-bearing-support-caps)
 2. [CB Circuit Board Holder](#CB-Circuit-Board-Holder)
-3. [CS Corner Supports](#cs-corner-board-holder)
+3. [CS Corner Supports](#cscornerboardholder)
 6. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
 
 
