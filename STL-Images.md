@@ -10,14 +10,14 @@
 
 ##STL meshes
 
-BSC bearing support caps
+##BSC bearing support caps
 
 Quantity 12
 
 ![BSC%20bearing%20support%20caps]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/BSC%20bearing%20support%20caps.PNG?raw=true)
 
-CB Circuit Board Holder
+##CB Circuit Board Holder
 
 Quantity 1
 
@@ -25,7 +25,7 @@ Quantity 1
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CB%20circuit%20board%20holder.PNG?raw=true)
 
 
-CS Corner Supports
+##CS Corner Supports
 
 Quantity 12
 
@@ -33,28 +33,28 @@ Quantity 12
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CS%20corner%20supports.PNG)
 
 
-DBB Dremel Bottom Bracket
+##DBB Dremel Bottom Bracket
 
 Quantity 1
 
 ![DBB%20Dremel%20bottom%20bracket]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/DBB%20Dremel%20bottom%20bracket.PNG)
 
-DG Drive gear(58 tooth gear and 22 gear)
+##DG Drive gear(58 tooth gear and 22 gear)
 
 Quantity 2
 
 ![DG%20%20Drive%20gear%20(58%20tooth%20gear%20and%2022%20gear)]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/DG%20%20Drive%20gear%20(58%20tooth%20gear%20and%2022%20gear).PNG)
 
-DTBA dremel holder top bracket adjuster
+##DTBA dremel holder top bracket adjuster
 
 Quantity 1
 
 ![DTBA%20dremel%20holder%20top%20bracket%20adjuster]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/DTBA%20dremel%20holder%20top%20bracket%20adjuster.PNG)
 
-DTBB dremel holder top bracket back
+##DTBB dremel holder top bracket back
 
 Quantity 1
 
