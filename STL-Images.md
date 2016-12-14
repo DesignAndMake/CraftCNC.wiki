@@ -36,7 +36,7 @@
 
 ##BSC bearing support caps
 
-[To STL download](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/BSC%20bearing%20support%20caps.stl)
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/BSC%20bearing%20support%20caps.stl)
 
 Quantity 12
 
@@ -45,7 +45,7 @@ Quantity 12
 
 ##CB Circuit Board Holder
 
-[To STL download](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/CB%20circuit%20board%20holder.stl)
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/CB%20circuit%20board%20holder.stl)
 
 Quantity 1
 
