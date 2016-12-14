@@ -1,5 +1,5 @@
 
-* Download and print the STL files [STL files](https://github.com/DesignAndMake/CraftCNC/wiki/STL-files)
+##* Download and print the STL files [STL files](https://github.com/DesignAndMake/CraftCNC/wiki/STL-files)
 
 1. [BSC bearing support caps](#bsc-bearing-support-caps)
 2. [CB Circuit Board Holder](#CB-Circuit-Board-Holder)
