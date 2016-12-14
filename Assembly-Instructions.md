@@ -16,11 +16,11 @@ Front Cover
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/front%20cover.png?raw=true)
 
 ##‘C’ Section Assembly
+###Exploded View
 
 ![c%20panels%201]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/c%20panels%201.png?raw=true)
 
-#Exploded View
 
 Fig1
 
