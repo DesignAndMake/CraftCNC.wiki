@@ -140,6 +140,9 @@ Insert both panels through the ‘C’ panels.
 > Note: this will be a tight fit so all holes must be inline through all ‘C’ panels
 
 #Assembly instructions
+
+[back to top](#c-section-assembly)
+
 ##‘Y’ Axis Section
 ###Exploded View
 
