@@ -7,12 +7,23 @@
 4. [DBB Dremel Bottom Bracket](#dbb-dremel-bottom-bracket)
 5. [ADG Drive gear 58 tooth gear and 22 gear](#dg-drive-gear-58-tooth-gear-and-22-gear)
 6. [DTBA dremel holder top bracket adjuster](#dtba-dremel-holder-top-bracket-adjuster)
-7. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
-8. [DBB Dremel Bottom Bracket](#dbb-dremel-bottom-bracket)
-9. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
+7. [DTBB dremel holder top bracket back](#dtbb-dremel-holder-top-bracket-back)
+8. [DTBF dremel top bracket front](#dtbf dremel-top-bracket-front)
+9. [GH gear housing](#gh-gear-housing) 
+10. [LST limit switch toggle](#lst-limit-switch-toggle)
+11. [MB&S motor and baring support](#mb&s-motor-and-baring-support)
 
-10. [DBB Dremel Bottom Bracket](#dbb-dremel-bottom-bracket)
-11. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
+12. [ADG Drive gear 58 tooth gear and 22 gear](#dg-drive-gear-58-tooth-gear-and-22-gear)
+13. [DTBA dremel holder top bracket adjuster](#dtba-dremel-holder-top-bracket-adjuster)
+14. [DTBB dremel holder top bracket back](#dtbb-dremel-holder-top-bracket-back)
+15. [DTBF dremel top bracket front](#dtbf dremel-top-bracket-front)
+16. [GH gear housing](#gh-gear-housing) 
+17. [LST limit switch toggle](#lst-limit-switch-toggle)
+18. [MB&S motor and baring support](#mb&s-motor-and-baring-support)
+
+
+
+
 
 
 ##STL meshes
@@ -68,33 +79,33 @@ Quantity 1
 ![DTBB%20dremel%20holder%20top%20bracket%20back]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/DTBB%20dremel%20holder%20top%20bracket%20back.PNG)
 
-CS Corner Supports
+##DTBF dremel top bracket front
+
+Quantity 1
+
+![DTBF%20dremel%20holder%20top%20bracket%20front]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/DTBF%20dremel%20holder%20top%20bracket%20front.PNG)
+
+##GH gear housing
+
+Quantity 2
+
+![GH%20gear%20housing]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/GH%20gear%20housing.PNG)
+
+##LST limit switch toggle
+
+Quantity 2
+
+![LST%20limit%20switch%20toggle]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/LST%20limit%20switch%20toggle.PNG)
+
+##MB&S motor and baring support
 
 Quantity 12
 
-![CS%20corner%20supports]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CS%20corner%20supports.PNG)
-
-##CS Corner Supports
-
-Quantity 12
-
-![CS%20corner%20supports]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CS%20corner%20supports.PNG)
-
-CS Corner Supports
-
-Quantity 12
-
-![CS%20corner%20supports]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CS%20corner%20supports.PNG)
-
-CS Corner Supports
-
-Quantity 12
-
-![CS%20corner%20supports]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CS%20corner%20supports.PNG)
+![M%26BS%20motor%20and%20baring%20support]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/M%26BS%20motor%20and%20baring%20support.PNG)
 
 CS Corner Supports
 
