@@ -15,12 +15,20 @@ Quantity 12
 ![BSC%20bearing%20support%20caps]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/BSC%20bearing%20support%20caps.PNG?raw=true)
 
-
-
 CB Circuit Board Holder
 
 Quantity 1
 
 ![CB%20circuit%20board%20holder]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CB%20circuit%20board%20holder.PNG?raw=true)
+
+
+CB Circuit Board Holder
+
+Quantity 1
+
+![CS%20corner%20supports]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/CS%20corner%20supports.PNG)
+
+
 
