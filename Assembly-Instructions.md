@@ -902,6 +902,13 @@ Fig 114
 
 #Assembly instructions
 ##Electronics Section
+###Exploded View
+
+![electronics%201]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/electronics%201.png?raw=true)
+###Exploded View
+![electronics%202]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/electronics%202.png?raw=true)
 
 Fig 115
 
