@@ -368,6 +368,10 @@ Attach PTFE self adhesive feet to the base of machine.
 
 #Assembly instructions
 ##‘X’ Axis Section
+###Exploded View
+
+![x%20axis%20]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/x%20axis%201.png?raw=true)
 
 Fig 47
 
