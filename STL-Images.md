@@ -36,7 +36,7 @@
 
 ##BSC bearing support caps
 
-[BSC%20bearing%20support%20caps.stl](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/BSC%20bearing%20support%20caps.stl)
+[STL mesh here](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/BSC%20bearing%20support%20caps.stl)
 
 Quantity 12
 
