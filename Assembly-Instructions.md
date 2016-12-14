@@ -625,6 +625,9 @@ Fig 77
 > Note: When all panels of the index panles are secured with the M6 bolts ensure the nuts are aligned parallel to the edge of machine table to avoid collision with bearing blocks. If the nuts make contact with bearing blocks before the limit switch toggle the limit switch will not operate.
 
 #Assembly instructions
+
+[back to top](#c-section-assembly)
+
 ##‘Z’ Axis Section
 ###Exploded View
 ![z%20axis%201]
