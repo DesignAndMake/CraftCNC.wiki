@@ -5,7 +5,7 @@
 3. [‘X’ Axis Section](#x-axis-section)
 4. [‘Z’ Axis Section](#z-axis-section)
 5. [Machine Covers And Dremel Fixture Assembly](#machine-covers-and-dremel-fixture-assembly)
-6. [Appendix A](#appendix-a) [G Shield PCB and 8pin connector instructions]
+6. [Appendix A](#appendix-a) G Shield PCB and 8pin connector instructions
 7. [Appendix B](#appendix-b)
 8. [Appendix C](#appendix-c)
 9. [Appendix D](#appendix-d)
