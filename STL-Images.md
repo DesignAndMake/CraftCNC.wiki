@@ -55,6 +55,8 @@ Quantity 1
 
 ##CS Corner Supports
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/CS%20corner%20supports.stl)
+
 Quantity 12
 
 ![CS%20corner%20supports]
@@ -63,12 +65,16 @@ Quantity 12
 
 ##DBB Dremel Bottom Bracket
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/DBB%20dremel%20bottom%20bracket%20.stl)
+
 Quantity 1
 
 ![DBB%20Dremel%20bottom%20bracket]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/DBB%20Dremel%20bottom%20bracket.PNG)
 
 ##DG Drive gear 58 tooth gear and 22 gear
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/DG%20drive%20gear%2058%20tooth%20gear%20and%2022%20gear.stl)
 
 Quantity 2
 
@@ -77,12 +83,16 @@ Quantity 2
 
 ##DTBA dremel holder top bracket adjuster
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/DTBA%20dremel%20holder%20top%20bracket%20adjuster.stl)
+
 Quantity 1
 
 ![DTBA%20dremel%20holder%20top%20bracket%20adjuster]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/DTBA%20dremel%20holder%20top%20bracket%20adjuster.PNG)
 
 ##DTBB dremel holder top bracket back
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/DBB%20dremel%20bottom%20bracket%20.stl)
 
 Quantity 1
 
@@ -91,12 +101,16 @@ Quantity 1
 
 ##DTBF dremel top bracket front
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/DTBF%20dremel%20holder%20top%20bracket%20front%20.stl)
+
 Quantity 1
 
 ![DTBF%20dremel%20holder%20top%20bracket%20front]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/DTBF%20dremel%20holder%20top%20bracket%20front.PNG)
 
 ##GH gear housing
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/GH%20gear%20housing.stl)
 
 Quantity 2
 
@@ -105,12 +119,16 @@ Quantity 2
 
 ##LST limit switch toggle
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/LST%20limit%20switch%20toggle.stl)
+
 Quantity 2
 
 ![LST%20limit%20switch%20toggle]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/LST%20limit%20switch%20toggle.PNG)
 
 ##MB&S motor and baring support
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/M%26BS%20motor%20and%20baring%20support.stl)
 
 Quantity 1
 
@@ -119,12 +137,16 @@ Quantity 1
 
 ##PCL panel clip left
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/PCL%20panel%20clip%20left.stl)
+
 Quantity 1
 
 ![PCL%20panel%20clip%20left]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/PCL%20panel%20clip%20left.PNG)
 
 ##PCR panel clip right
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/PCR%20Panel%20clip%20right.stl)
 
 Quantity 1
 
@@ -133,12 +155,16 @@ Quantity 1
 
 ##PS power socket support long
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/PS%20power%20socket%20support%20long.stl)
+
 Quantity 1
 
 ![PS power socket support long]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/PS%20power%20socket%20support%20long.PNG)
 
 ##SGS corner safety guard supports
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/SGS%20corner%20safety%20guard%20supports.stl)
 
 Quantity 2
 
@@ -147,12 +173,16 @@ Quantity 2
 
 ##SGSL rear left safety guard bracket short
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/SGSL%20rear%20left%20safety%20guard%20bracket%20short.stl)
+
 Quantity 1
 
 ![SGSL%20rear%20left%20safety%20guard%20bracket%20short]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/SGSL%20rear%20left%20safety%20guard%20bracket%20short.PNG)
 
 ##SGSR rear right safety guard bracket short
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/SGSR%20rear%20right%20safety%20guard%20bracket%20short.stl)
 
 Quantity 1
 
@@ -161,12 +191,16 @@ Quantity 1
 
 ##VO vacuum outer fitting
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/VO%20vacuum%20outer%20fitting.stl)
+
 Quantity 1
 
 ![VO%20vacuum%20outer%20fitting]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/VO%20vacuum%20outer%20fitting.PNG)
 
 ##Vi vacuum inner fitting
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/Vi%20vacuum%20inner%20fitting.stl)
 
 Quantity 1
 
@@ -175,12 +209,16 @@ Quantity 1
 
 ##XAR x axis rack
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/XAR%20x%20axis%20rack.stl)
+
 Quantity 1
 
 ![XAR%20x%20axis%20rack]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/XAR%20x%20axis%20rack.PNG)
 
 ##YAR Y axis rack
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/YAR%20Y%20axis%20rack.stl)
 
 Quantity 1
 
@@ -189,12 +227,16 @@ Quantity 1
 
 ##ZASL Z axis support left
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/ZASL%20Z%20axis%20support%20left%20.stl)
+
 Quantity 1
 
 ![CS%20corner%20supports]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/ZASL%20Z%20axis%20support%20left.PNG)
 
 ##ZASR Z axis support right
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/ZASR%20Z%20axis%20support%20right.stl)
 
 Quantity 1
 
@@ -203,12 +245,16 @@ Quantity 1
 
 ##ZBSH z axis ball screw holder
 
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/ZBSH%20z%20axis%20ball%20screw%20holder.stl)
+
 Quantity 1
 
 ![ZBSH%20z%20axis%20ball%20screw%20holder]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/ZBSH%20z%20axis%20ball%20screw%20holder.PNG)
 
 ##ZK Z axis knob
+
+[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/ZK%20Z%20axis%20knob.stl)
 
 Quantity 1
 
