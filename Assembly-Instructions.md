@@ -6,9 +6,9 @@
 4. [‘Z’ Axis Section](#z-axis-section)
 5. [Machine Covers And Dremel Fixture Assembly](#machine-covers-and-dremel-fixture-assembly)
 6. [Appendix A](#appendix-a) 'G Shield PCB and 8pin connector instructions'
-7. [Appendix B](#appendix-b)
-8. [Appendix C](#appendix-c)
-9. [Appendix D](#appendix-d)
+7. [Appendix B](#appendix-b) 'Flash Arduino with the Grbl controller'
+8. [Appendix C](#appendix-c) 'Install 'V-Transfer' control software'
+9. [Appendix D](#appendix-d) 'Index Table Alignment'.
 
 Front Cover
 
