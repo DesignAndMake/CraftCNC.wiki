@@ -1,6 +1,6 @@
 Download and print the STL files
 
-1. [BSC bearing support caps](#BSC-bearing-support-caps)
+1. [BSC bearing support caps](#bsc-bearing-support-caps)
 2. [‘Y’ Axis Section](#y-axis-section)
 3. [‘X’ Axis Section](#x-axis-section)
 4. [‘Z’ Axis Section](#z-axis-section)
