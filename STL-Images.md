@@ -1,5 +1,5 @@
 
-## * Download and print the STL files [STL files](https://github.com/DesignAndMake/CraftCNC/wiki/STL-files)
+## Go to all [STL files](https://github.com/DesignAndMake/CraftCNC/wiki/STL-files)
 
 ##All STL files...see below for more details.
 
