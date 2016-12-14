@@ -1,1 +1,1 @@
-[back to top](#c-section-assembly)
+Download and print the STL files
