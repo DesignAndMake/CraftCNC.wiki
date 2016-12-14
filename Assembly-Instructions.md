@@ -149,17 +149,17 @@ Insert both panels through the ‘C’ panels.
 
 Fig 17
 
-![Fig 17]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig17.png)
-
-‘Y’ axis assembly
-
-Fig 18
-
 ![Fig 18]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig18.png)
 
 Select Panel (YB, YBP, YF, YM) 6 CS corner supports, USB fixture, Power socket and PS holder 4xM3x20mm bolts/nuts and the Stop button
+
+Fig 18
+
+![Fig 17]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig17.png)
+
+‘Y’ axis assembly items required
 
 Fig 19
 
