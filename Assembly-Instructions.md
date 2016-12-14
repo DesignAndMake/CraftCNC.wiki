@@ -370,7 +370,7 @@ Attach PTFE self adhesive feet to the base of machine.
 
 #Assembly instructions 
 
-[back to top](#Front-Cover)
+[back to top](#front-cover)
 
 ##‘X’ Axis Section
 ###Exploded View
