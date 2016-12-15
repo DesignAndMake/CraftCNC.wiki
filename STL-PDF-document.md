@@ -7,7 +7,4 @@
 [Download Fixtures and fittings PDF here](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/FixturesAndFittings.pdf)
 
 
-[Download Assembly instructions PDF here](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/AssemblyInstructions.pdf)
-
-
-CraftCNC/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/AssemblyInstructions.pdf
+[Download Assembly instructions PDF here](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/AssemblyInstructions.pdf
