@@ -9,8 +9,16 @@ If you want to build your own machine follow these steps:
 * Grab a project from [Design & Make](https://www.designandmake.com)
 * Your off!
 
+##‘C’ Section Assembly
+###Exploded View
+
+https://youtu.be/AgFhe7jJRv0
+
+![c%20panels%201]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/c%20panels%201.png?raw=true)
+
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
-" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+" target="_blank"><img src="http://img.youtube.com/vi/youtu.be/AgFhe7jJRv0/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 Or, in pure Markdown, but losing the image sizing and border:
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www
