@@ -3,8 +3,8 @@
 
 * [Download all DXF](https://github.com/DesignAndMake/CraftCNC/tree/master/CraftCNC_D1/Hardware/DXF%20infromation)
 
-* [Download dfx 10mm sheet 1]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%2010mm%20sheet/D1%2010MM%20Material%20layer1.dxf)
+* [Download dfx 5mm sheet 1]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%205mm%20sheet/D1%205mm%20layer%201.dxf)
 
 * ####Note: When downloading the dxf format files, hover over the download link, right mouse click and save onto your pc. This should guarantee the file will download in the correct format. see image here.
 
