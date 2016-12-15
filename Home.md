@@ -10,5 +10,5 @@ If you want to build your own machine follow these steps:
 * Your off!
 
 ![IMAGE ALT TEXT HERE]
-(http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)]
+(http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)
 (hhttps://youtu.be/AgFhe7jJRv0)
