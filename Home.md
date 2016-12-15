@@ -7,7 +7,7 @@ If you want to build your own machine follow these steps:
 * Follow the [Assembly Instructions](https://github.com/DesignAndMake/CraftCNC/wiki/Assembly-Instructions)
 * Download and install the control software
 * Grab a project from [Design & Make](https://www.designandmake.com)
-* Your off!
+* You're off!
 
 ##Self-build CNC
 [![Self-build CNC]
