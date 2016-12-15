@@ -12,7 +12,7 @@ If you want to build your own machine follow these steps:
 
 https://youtu.be/AgFhe7jJRv0
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=https://youtu.be/AgFhe7jJRv0="_blank"><img src="http://img.youtube.com/vi/https://youtu.be/AgFhe7jJRv0/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=youtu.be/AgFhe7jJRv0="_blank"><img src="http://img.youtube.com/vi/https://youtu.be/AgFhe7jJRv0/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=youtu.be/AgFhe7jJRv0
