@@ -24,6 +24,9 @@
 * [Download dfx 5mm sheet 2]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%205mm%20sheet/D1%205mm%20layer%202.dxf)
 
+![DXF%205mm%20sheet%202]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%205mm%20sheet/DXF%205mm%20sheet%202.PNG)
+
 
 * 
 
