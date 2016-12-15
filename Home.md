@@ -9,6 +9,7 @@ If you want to build your own machine follow these steps:
 * Grab a project from [Design & Make](https://www.designandmake.com)
 * Your off!
 
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YAgFhe7jJRv0/0.jpg)](http://www.youtube.com/watch
 
 https://youtu.be/AgFhe7jJRv0
 
