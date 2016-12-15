@@ -13,7 +13,7 @@ If you want to build your own machine follow these steps:
 
 https://youtu.be/AgFhe7jJRv0
 
-![]
+![Graphics/Rack%20and%20pinion%20drive%20ds3z%2033mm%20motorZ%20render%20only2.33.jpg]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/Rack%20and%20pinion%20drive%20ds3z%2033mm%20motorZ%20render%20only2.33.jpg)(https://youtu.be/AgFhe7jJRv0)
 
 ![Fig 5]
