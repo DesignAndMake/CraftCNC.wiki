@@ -10,7 +10,7 @@ If you want to build your own machine follow these steps:
 * You're off!
 
 ##Self-build CNC 
-### AKA Harry's Plotter
+### Harry's Plotter
 [![Self-build CNC]
 (http://img.youtube.com/vi/AgFhe7jJRv0/0.jpg)]
 (https://youtu.be/AgFhe7jJRv0)
