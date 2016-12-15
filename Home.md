@@ -12,7 +12,7 @@ If you want to build your own machine follow these steps:
 
 https://youtu.be/AgFhe7jJRv0
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg](https://youtu.be/AgFhe7jJRv0)
+[![Fig 5](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg](https://youtu.be/AgFhe7jJRv0)
 
 ![Fig 5]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig5.png)
