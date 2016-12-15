@@ -9,5 +9,5 @@ If you want to build your own machine follow these steps:
 * Grab a project from [Design & Make](https://www.designandmake.com)
 * Your off!
 
-![Graphics/Rack%20and%20pinion%20drive%20ds3z%2033mm%20motorZ%20render%20only2.33.jpg](http://img.youtube.com/vi/YAgFhe7jJRv0/0.jpg)
+![Rack%20and%20pinion%20drive%20ds3z%2033mm%20motorZ%20render%20only2.33.jpg](Graphics/Rack%20and%20pinion%20drive%20ds3z%2033mm%20motorZ%20render%20only2.33.jpg)
 
