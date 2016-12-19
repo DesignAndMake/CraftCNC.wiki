@@ -9,7 +9,6 @@ If you want to build your own machine follow these steps:
 * Download and install the control software
 * Grab a project from [Design & Make](https://www.designandmake.com)
 * You're off!
-
 ###Alternatively
 Download the the Vectric trial software version and load the CVR design files directly.
 * Download [Vectric trial software](http://www.vectric.com/products/aspire/trial.html)
