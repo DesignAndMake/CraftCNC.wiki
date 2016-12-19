@@ -6,8 +6,6 @@
 * [Download dfx 10mm sheet 1]
 (https://raw.githubusercontent.com/DesignAndMake/CraftCNC/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%2010mm%20sheet/D1%2010MM%20Material%20layer1.dxf)
 
-Our laser cutter is 500mm x 300mm so it looks like we'll be splitting up moving
-
 * ####Note: When downloading the dxf format files, hover over the download link, right mouse click and save onto your pc. This should guarantee the file will download in the correct format. see image here.
 
 ![right%20mouse%20click]
