@@ -1,4 +1,4 @@
-#Vectric trial software
+#Vectric Trial software
 
 ##Download Vectric's fully functional Aspire trial software.
 
