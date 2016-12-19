@@ -9,3 +9,6 @@ You will need access to a 3D printer for the build fixtures, a laser cutter for 
 We welcome your feedback and any improvements you may like to contribute to the overall design of the machine.
 
 * [Home] (https://github.com/DesignAndMake/CraftCNC/wiki)
+
+![purple%20cover%20machine.PNG]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/purple%20cover%20machine.PNG)
