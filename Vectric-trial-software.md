@@ -6,4 +6,4 @@ The trial version can be used to cut a selection of our extensive collection of 
 
 Step by step tutorials and videos are also available With onscreen simulation functionality too. 
 
-[link to Vectric Trial software page] (http://www.vectric.com/products/aspire/trial.html)
+* [Link to Vectric Trial software page] (http://www.vectric.com/products/aspire/trial.html)
