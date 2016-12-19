@@ -1,15 +1,4 @@
-Vectric trial software
-
-Products - Aspire	
-Overview
- 	
-Process
- 	
-Features
- 	
-Customer Stories
- 	
-Trial Download
+#Vectric trial software
 
 ##Download Vectric's fully functional Aspire trial software.
 
