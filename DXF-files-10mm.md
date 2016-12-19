@@ -1,7 +1,7 @@
 
 #Download DXF files
 
-* [Download all DXF](https://github.com/DesignAndMake/CraftCNC/tree/master/CraftCNC_D1/Hardware/DXF%20infromation)
+* [Link to Download all DXF](https://github.com/DesignAndMake/CraftCNC/tree/master/CraftCNC_D1/Hardware/DXF%20infromation)
 
 * [Download dfx 10mm sheet 1]
 (https://raw.githubusercontent.com/DesignAndMake/CraftCNC/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%2010mm%20sheet/D1%2010MM%20Material%20layer1.dxf)
