@@ -11,6 +11,8 @@ If you want to build your own machine follow these steps:
 * You're off!
 
 ###Alternatively
+* Load the CVR design files directly into the trial software.
+* Download Vectric trial software and open the designs directly. [Vectric trial software]
 
 
 ##Self-build CNC 
