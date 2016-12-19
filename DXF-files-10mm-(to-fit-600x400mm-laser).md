@@ -1,6 +1,8 @@
 
 #Download DXF files
 
+####(to fit 600x400mm laser)
+
 * [Link to Download all DXF](https://github.com/DesignAndMake/CraftCNC/tree/master/CraftCNC_D1/Hardware/DXF%20infromation)
 
 * [Download dfx 10mm sheet 1]
