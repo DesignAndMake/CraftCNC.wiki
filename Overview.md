@@ -8,3 +8,4 @@ You will need access to a 3D printer for the build fixtures, a laser cutter for 
 
 We welcome your feedback and any improvements you may like to contribute to the overall design of the machine.
 
+* Home (https://github.com/DesignAndMake/CraftCNC/wiki)
