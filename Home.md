@@ -9,6 +9,8 @@ If you want to build your own machine follow these steps:
 * Grab a project from [Design & Make](https://www.designandmake.com)
 * You're off!
 
+* Download Vectric trial software too.
+
 ##Self-build CNC 
 ### Harry's Plotter
 [![Self-build CNC]
