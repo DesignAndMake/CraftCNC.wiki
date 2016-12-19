@@ -10,7 +10,7 @@
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%205mm%20sheet/right%20mouse%20click.PNG)
 
 * [Download dfx 3mm sheet 1]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%203mm%20sheet/D1%203mm%20sheet%20layer%201.dxf)
+(https://raw.githubusercontent.com/DesignAndMake/CraftCNC/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%203mm%20sheet/D1%203mm%20sheet%20layer%201.dxf)
 
 ![DXF%203mm%20sheet%201]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%203mm%20sheet/DXF%203mm%20sheet%201.PNG)
@@ -24,7 +24,7 @@
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%205mm%20sheet/right%20mouse%20click.PNG)
 
 * [Download dfx 3mm sheet 2]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%203mm%20sheet/D1%203mm%20sheet%20layer%202.dxf)
+(https://raw.githubusercontent.com/DesignAndMake/CraftCNC/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%203mm%20sheet/D1%203mm%20sheet%20layer%202.dxf)
 
 ![DXF%203mm%20sheet%202]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%203mm%20sheet/DXF%203mm%20sheet%202.PNG)
@@ -38,7 +38,7 @@
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%205mm%20sheet/right%20mouse%20click.PNG)
 
 * [Download dfx 3mm sheet 3]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%203mm%20sheet/D1%203mm%20sheet%20layer%203.dxf)
+(https://raw.githubusercontent.com/DesignAndMake/CraftCNC/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%203mm%20sheet/D1%203mm%20sheet%20layer%203.dxf)
 
 ![DXF%203mm%20sheet%203]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/DXF%20infromation/D1%203mm%20sheet/DXF%203mm%20sheet%203.PNG)
