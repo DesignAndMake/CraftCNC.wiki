@@ -11,9 +11,9 @@ If you want to build your own machine follow these steps:
 * You're off!
 
 ###Alternatively
-DOwnload the the Vectric trial software version and load the CVR design files directly.
-* Download Vectric trial software. [Vectric trial software](http://www.vectric.com/products/aspire/trial.html)
-* Download CVR design files
+Download the the Vectric trial software version and load the CVR design files directly.
+* Download [Vectric trial software](http://www.vectric.com/products/aspire/trial.html)
+* Download [ 10mm CVR Design files] (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/Vectric%20CRV%20files/D1%20all%20vectors%2010MM%20Material.crv3d)
 
 
 ##Self-build CNC 
