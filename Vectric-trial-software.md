@@ -11,5 +11,6 @@ Step by step tutorials and videos are also available with onscreen simulation fu
 ![woodencarvedbird.png]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/Vectric%20CRV%20files/woodencarvedbird.png)
 
-* [Link to Vectric Trial Software page] (http://www.vectric.com/products/aspire/trial.html)
+* [Link to Vectric Aspire Trial Software](http://www.vectric.com/products/aspire/trial.html)
+* [Link to All Vectric Trial Software](http://www.vectric.com/downloads/trial-software.html)
 
