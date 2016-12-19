@@ -6,4 +6,7 @@ The trial version can be used to cut a selection of our extensive collection of 
 
 Step by step tutorials and videos are also available With onscreen simulation functionality too. 
 
+
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/Vectric%20CRV%20files/woodencarvedbird.png)
+
 * [Link to Vectric Trial Software page] (http://www.vectric.com/products/aspire/trial.html)
