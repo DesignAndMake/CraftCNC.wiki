@@ -4,7 +4,7 @@
 
 The trial version can be used to cut a selection of our extensive collection of Free Projects. These files can be opened, adjusted to suit your CNC setup and then saved to carve on your machine. 
 
-Step by step tutorials and videos are also available With onscreen simulation functionality too. 
+Step by step tutorials and videos are also available with onscreen simulation functionality too. 
 
 ###Design and Machine with Vectric Software
 
