@@ -1,3 +1,8 @@
+[Link to Total cost]
+(https://github.com/DesignAndMake/CraftCNC/wiki/Component-Costs-(Approx))
+
+
+
 | QTY       | Electronics_Components_list | Total_GDP  | Websites |
 | ------------- |:----------------------------:| ------------:|:-----------|
 |1	|Emergency stop button	|2.9	|http://www.ebay.co.uk/itm/271929380606?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
