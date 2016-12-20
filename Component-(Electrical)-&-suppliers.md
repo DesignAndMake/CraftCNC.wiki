@@ -54,7 +54,7 @@
 |	1	|	ZK	|	‘Z’ axis knob	|	0.0924	|	6.6	|	
 |		|		|	Total	|	11.4604	|	818.6	|	
 
-| QTY   | 	Fixtures and fittings | 	Total_GDP	 |		Websites|
+| QTY   | 	Fixtures_and_Fittings | 	Total_GDP	 |		Websites|
 | ------------- | :------------|-----------:|:-----------|
 |	Qty			|	Fixtures and fittings	|	Total			|	Websites
 |	2			|	M6 x 70mm bolts	|	0.2			|	any hardwatr store
