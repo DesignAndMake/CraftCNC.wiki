@@ -1,4 +1,4 @@
-| QTY       | Electronics_Components_list | Total  | Websites|
+| QTY       | Electronics_Components_list | Total_GDP  | Websites|
 | ------------- |:----------------------------:| ------------:|-----------|
 |1	|Emergency stop button	|2.9	|http://www.ebay.co.uk/itm/271929380606?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
 |1	|USB B to B connection	|3.75	|http://www.ebay.co.uk/itm/142003200670?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
@@ -17,7 +17,7 @@
 |1	|1 x led lighting strip.	|2.39	|http://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR5.TRC2.A0.H0.TRS0&_nkw=flexible+led+strip&_sacat=0
 	|Total	|162.83	
 
-| QTY       | 	Plastic sheets| Total  | Websites|
+| QTY       | 	Plastic sheets| Total_GDP  | Websites|
 | ------------- |:----------------------------:| ------------:|-----------|
 |	3	|	3mm 3x sheets 400x600  Perspex acrylic sheets	|	16.8	|	https://www.plasticsheetsdirect.co.uk/			
 |	5	|	5mm 5x sheets 400x600 Perspex acrylic sheets	|	33.6	|	https://www.plasticsheetsdirect.co.uk/			
