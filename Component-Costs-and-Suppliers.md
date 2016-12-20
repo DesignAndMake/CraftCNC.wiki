@@ -1,5 +1,5 @@
 
-| Qty | Appromimate Machine costs          | Total GDP |
+| Qty | Approximate Machine costs         | Total GDP |
 | ------------- |:-------------:| -----:|
 |Totals	|Fixtures and fittings	|88.82
 |Totals	|Plastic sheets (Perspex)	|87.76
