@@ -8,3 +8,6 @@
 |1	|Dremel 3000	|?
 | **Total** | **Inc VAT**        |**350.87** |
 
+
+[Link to itemised list of components]
+(https://github.com/DesignAndMake/CraftCNC/wiki/Components-itemised-&-suppliers)
