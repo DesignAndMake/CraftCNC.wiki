@@ -22,6 +22,9 @@
 |1	|1 x led lighting strip.	|2.39	|http://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR5.TRC2.A0.H0.TRS0&_nkw=flexible+led+strip&_sacat=0
 	|Total	|162.83	
 
+[Link to Electrical PDF]
+https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/ElectricalComponents.pdf
+
 | QTY       | 	Plastic_Acrylic_Sheets | Total_GDP  | Websites|
 | ------------- |:----------------------------:| ------------:|-----------|
 |	3	|	3mm 3x sheets 400x600  Perspex acrylic sheets	|	16.8	|	https://www.plasticsheetsdirect.co.uk/			
