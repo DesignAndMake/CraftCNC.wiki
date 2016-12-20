@@ -17,7 +17,8 @@
 |1	|1 x led lighting strip.	|2.39	|http://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR5.TRC2.A0.H0.TRS0&_nkw=flexible+led+strip&_sacat=0
 	|Total	|162.83	
 
-|	QTY	|	Plastic sheets (Perspex)	|	Cost	|	website			
+| QTY       | 	Plastic sheets| Total  | Websites|
+| ------------- |:----------------------------:| ------------:|-----------|
 |	3	|	3mm 3x sheets 400x600  Perspex acrylic sheets	|	16.8	|	https://www.plasticsheetsdirect.co.uk/			
 |	5	|	5mm 5x sheets 400x600 Perspex acrylic sheets	|	33.6	|	https://www.plasticsheetsdirect.co.uk/			
 |	2	|	10mm 3x sheets 400x600 Perspex acrylic sheets	|	37.36	|	https://www.plasticsheetsdirect.co.uk/			
