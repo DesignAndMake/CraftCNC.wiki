@@ -5,7 +5,7 @@
 |Totals|Electronics |162.83|
 |Totals	|3D printed parts	|11.46|
 |1	|Dremel 3000	|32|
-| **Total** | **Inc VAT**        |**390.17** |
+
 
 | Qty | Machine costs          | Total  |
 | ------------- |:-------------:| -----:|
@@ -14,5 +14,5 @@
 |Totals	|Electronics 	|162.83
 |Totals	|3D printed parts	|11.46
 |1	|Dremel 3000	|?
-		
-|	1|Machine total	|350.87
+| **Total** | **Inc VAT**        |**350.87** |
+|	1|Machine total	|
