@@ -1,5 +1,5 @@
 [Garbl Control infromation]
-   $0=15 (step pulse, usec)
+($0=15 (step pulse, usec)
    $1=43 (step idle delay, msec)
    $2=0 (step port invert mask:00000000)
    $3=4 (dir port invert mask:00000100)
@@ -29,4 +29,4 @@
    $122=100.000 (z accel, mm/sec^2)
    $130=150.000 (x max travel, mm)
    $131=130.000 (y max travel, mm)
-   $132=70.000 (z max travel, mm)
+   $132=70.000 (z max travel, mm))
