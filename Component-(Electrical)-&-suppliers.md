@@ -25,7 +25,7 @@
 |		|	Total	|	87.76	|				
 
 
-| QTY       | Code | 3D_printed_parts	 | 	weight|	Total	|	Websites|
+| QTY       | Code | 3D_Printed_Components	 | 	weight|	Total	|	Websites|
 | ------------- |:----------------------------:| ------------:|-----------|-----------|-----------|
 |	12	|	BSC 	|	Bearing support caps	|	0.3864	|	27.6	|	support@3dexfilament.com
 |	1	|	CB	|	Circuit board holder	|	0.3458	|	24.7	|	http://www.ebay.co.uk/itm/3D-Printer-PC-Polycarbonate-Filament-1-75-3mm-Black-White-Natural-1KG-Roll-/111626061692
