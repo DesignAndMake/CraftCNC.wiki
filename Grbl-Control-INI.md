@@ -1,4 +1,4 @@
-  Garbl Control infromation
+  [Garbl Control infromation]
 
    $0=15 (step pulse, usec)
    $1=43 (step idle delay, msec)
