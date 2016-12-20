@@ -1,8 +1,5 @@
 | Qty | Machine costs          | Total  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
 |Totals|	Fixtures and fittings	|96.12|
 |Totals	|Plastic sheets (Perspex)	|87.76|
 |Totals|Electronics |162.83|
