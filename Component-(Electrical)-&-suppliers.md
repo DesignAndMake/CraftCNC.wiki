@@ -24,3 +24,32 @@
 |	2	|	10mm 3x sheets 400x600 Perspex acrylic sheets	|	37.36	|	https://www.plasticsheetsdirect.co.uk/			
 |		|	Total	|	87.76	|				
 
+| QTY       | Code | 3D printed parts	 | 	weight|	Total	|	Filament supplier Ikg|
+| ------------- |:----------------------------:| ------------:|-----------|-----------|-----------|
+|	Qty	|	Code	|	3D printed parts	|	weight	|	Total	|	Filament supplier Ikg
+|	12	|	BSC 	|	Bearing support caps	|	0.3864	|	27.6	|	support@3dexfilament.com
+|	1	|	CB	|	Circuit board holder	|	0.3458	|	24.7	|	http://www.ebay.co.uk/itm/3D-Printer-PC-Polycarbonate-Filament-1-75-3mm-Black-White-Natural-1KG-Roll-/111626061692
+|	12	|	CS	|	 Corner supports	|	3.696	|	264	|	
+|	1	|	DBB	|	Dremel bottom bracket	|	0.3318	|	23.7	|	
+|	2	|	DG	|	Drive gear (58 tooth gear and 22 gear)	|	0.2576	|	18.4	|	
+|	1	|	DTBA	|	 Dremel holder top bracket adjuster	|	0.042	|	3	|	
+|	1	|	DTBB	|	Dremel holder top bracket back	|	0.3542	|	25.3	|	
+|	1	|	DTBF	|	Dremel holder top bracket front	|	0.224	|	16	|	
+|	2	|	GH	|	Gear housing	|	0.462	|	33	|	
+|	2	|	LST	|	 Limit switch toggle	|	0.0448	|	3.2	|	
+|	1	|	M&BS	|	motor and baring support	|	0.1316	|	9.4	|	
+|	1	|	PCL	|	 Panel clip left	|	0.2618	|	18.7	|	
+|	1	|	PCR	|	Panel clip right	|	0.2618	|	18.7	|	
+|	1	|	PS	|	power socket support long	|	0.1022	|	7.3	|	
+|	2	|	SGS	|	Corner safety guard supports	|	1.1676	|	83.4	|	
+|	1	|	SGSL	|	 Rear left safety guard bracket short	|	0.3024	|	21.6	|	
+|	1	|	SGSR	|	Rear right safety guard bracket short	|	0.3024	|	21.6	|	
+|	1	|	Vi	|	Vacuum inner fitting	|	0.252	|	18	|	
+|	1	|	VO	|	Vacuum outer fitting	|	0.308	|	22	|	
+|	1	|	XAR	|	‘X’axis rack	|	0.1232	|	8.8	|	
+|	1	|	YAR	|	‘Y’ axis rack	|	0.1372	|	9.8	|	
+|	1	|	ZASL	|	‘Z’ axis support left	|	0.84	|	60	|	
+|	1	|	ZASR	|	‘Z’ axis support right	|	0.84	|	60	|	
+|	1	|	ZBSH	|	‘Z’ axis ball screw holder	|	0.1932	|	13.8	|	
+|	1	|	ZK	|	‘Z’ axis knob	|	0.0924	|	6.6	|	
+|		|		|	Total	|	11.4604	|	818.6	|	
