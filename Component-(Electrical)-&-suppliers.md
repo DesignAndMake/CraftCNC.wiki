@@ -53,3 +53,42 @@
 |	1	|	ZBSH	|	‘Z’ axis ball screw holder	|	0.1932	|	13.8	|	
 |	1	|	ZK	|	‘Z’ axis knob	|	0.0924	|	6.6	|	
 |		|		|	Total	|	11.4604	|	818.6	|	
+
+| QTY   | 	Fixtures and fittings | 	Total_GDP	 |		Websites|
+| ------------- | :------------|-----------:|:-----------|
+|	Qty			|	Fixtures and fittings	|	Total			|	Websites
+|	2			|	M6 x 70mm bolts	|	0.2			|	any hardwatr store
+|	10			|	M6 x 50mm bolts	|	2			|	any hardwatr store
+|	2			|	M6 x 30mm bolts	|	0.4			|	any hardwatr store
+|	8			|	M6 x 20mm bolts	|	1.6			|	any hardwatr store
+|	4			|	M4 x 40mm bolts	|	0.8			|	any hardwatr store
+|	12			|	M4 x 25mm bolts 	|	2.4			|	any hardwatr store
+|	28			|	M4 x 20mm bolts	|	5.6			|	any hardwatr store
+|	36			|	M4 x 12mm bolts	|	3.6			|	any hardwatr store
+|	9			|	M3 x 20mm bolts	|	0.9			|	any hardwatr store
+|	8			|	M3 x 15mm bolts	|	0.8			|	any hardwatr store
+|	4			|	M3 x 12mm bolts	|	0.4			|	any hardwatr store
+|	6			|	M3 x 10mm bolts	|	0.6			|	any hardwatr store
+|	6			|	M2 x 19mm bolts	|	0.6			|	any hardwatr store
+|	4			|	M8 domed nuts	|	2.4			|	any hardwatr store
+|	6			|	M6 hexagonal lock nuts	|	0.3			|	any hardwatr store
+|	16			|	M6 square nuts	|	0.8			|	any hardwatr store
+|	32			|	M4 Hexagonal nuts	|	0.96			|	any hardwatr store
+|	31			|	M3 Hexagonal nuts	|	0.62			|	any hardwatr store
+|	6			|	M2 Hexagonal nuts	|	0.12			|	any hardwatr store
+|	12			|	M8 large washers	|	0.24			|	any hardwatr store
+|	14			|	M6 small washers	|	0.14			|	any hardwatr store
+|	10			|	M3 washers	|	0.1			|	any hardwatr store
+|	6			|	M2 Washers	|	0.06			|	any hardwatr store
+|	2			|	8mm Threaded rod 295mm	|	2			|	https://www.amazon.co.uk/Silver-Stainless-Steel-Threaded-Stock/dp/B00E0G1OO6/ref=sr_1_1?ie=UTF8&qid=1480439465&sr=8-1&keywords=8mm+threaded+bar
+|	12			|	Bearing blocks	|	24			|	http://ooznest.co.uk/index.php
+|	2			|	Pinion gear	|	4.08			|	http://www.ebay.co.uk/itm/291889849109?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
+|	4			|	10mm bearings	|	1.68			|	http://www.ebay.co.uk/itm/400644059072?_trksid=p2060353.m2749.l2649&var=670195599399&ssPageName=STRK%3AMEBIDX%3AIT
+|	1			|	22 mm bearing	|	0.28			|	http://www.ebay.co.uk/itm/10Pcs-Miniature-Model-Rubber-Sealed-Metal-Shielded-Metric-Ball-Bearings-/281958399181?var=&hash=item41a607bccd:m:mrrHly96slX7IWESy1IziwQ
+|	2			|	8mm vacuum tube 400mm	|	2			|	http://www.ebay.co.uk/itm/PVC-Tube-Clear-Plastic-Hose-Pipe-Food-Grade-Fish-Pond-Car-Aquariums-Fuel-Air-/291264414768?var=590417000308&hash=item43d0b64430:m:m2Lp9k3ZXxpBaJlqnvK-FJA
+|	6			|	8mm ground steel bars 2x150mm, 2x230mm and 2x270mm	|	24			|	http://ooznest.co.uk/3D-Printer-Mechanical-Parts/Rods/Hardened-Steel-Smooth-Rods
+|	1			|	Roll of mounting tape	|	1			|	http://www.ebay.co.uk/itm/1-X-5M-Double-Sided-Strong-Sticky-Self-Adhesive-Foam-Tape-Mounting-Fixing-PadHGG/191920025101?_trksid=p2045573.c100508.m3226&_trkparms=aid%3D555014%26algo%3DPL.DEFAULT%26ao%3D1%26asc%3D38661%26meid%3Db69f6514fef848d8b9b760ddbe89bae9%26pid%3D100508%26rk%3D1%26rkt%3D1%26
+|	6			|	PTFE glides for base of machine	|	4.14			|	https://www.amazon.co.uk/gp/product/B002NQ7FJI/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
+					Total	|	88.82			|	
+
+
