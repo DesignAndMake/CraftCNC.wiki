@@ -6,5 +6,5 @@
 |Totals	|3D printed parts	|11.46|
 |1	|Dremel 3000	|32|
 
-| Total  | Inc Dremel          | 390.17 |
+| Total  | Inc Dremel          | Y 390.17 |
 | ------------- |:-------------:| -----:|
