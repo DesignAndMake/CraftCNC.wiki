@@ -23,7 +23,7 @@
 	|Total	|162.83	
 
 [Link to Electrical PDF]
-https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/ElectricalComponents.pdf
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/ElectricalComponents.pdf)
 
 | QTY       | 	Plastic_Acrylic_Sheets | Total_GDP  | Websites|
 | ------------- |:----------------------------:| ------------:|-----------|
