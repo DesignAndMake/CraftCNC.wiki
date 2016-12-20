@@ -62,6 +62,9 @@
 |	1	|	ZK	|	‘Z’ axis knob	|	0.0924	|	6.6	|	
 |		|		|	Total	|	11.4604	|	818.6	|	
 
+[Link to Printed components PDF]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/STLMeshList.pdf)
+
 | QTY   | 	Fixtures_and_Fittings | 	Total_GDP	 |		Websites|
 | ------------- | :------------|-----------:|:-----------|
 |	2			|	M6 x 70mm bolts	|	0.2			|	any hardwatr store
