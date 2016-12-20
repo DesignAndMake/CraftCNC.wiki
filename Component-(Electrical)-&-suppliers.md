@@ -56,7 +56,6 @@
 
 | QTY   | 	Fixtures_and_Fittings | 	Total_GDP	 |		Websites|
 | ------------- | :------------|-----------:|:-----------|
-|	Qty			|	Fixtures and fittings	|	Total			|	Websites
 |	2			|	M6 x 70mm bolts	|	0.2			|	any hardwatr store
 |	10			|	M6 x 50mm bolts	|	2			|	any hardwatr store
 |	2			|	M6 x 30mm bolts	|	0.4			|	any hardwatr store
