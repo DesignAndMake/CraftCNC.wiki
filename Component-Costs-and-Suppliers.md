@@ -1,4 +1,4 @@
-| QTY       | Electronics_components | Total  | Websites|
+| QTY       | Electronics_Components | Total  | Websites|
 | ------------- |:----------------------------:| ------------:|-----------:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
