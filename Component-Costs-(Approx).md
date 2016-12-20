@@ -11,3 +11,6 @@
 
 [Link to itemised list of components]
 (https://github.com/DesignAndMake/CraftCNC/wiki/Components-itemised-&-suppliers)
+
+[Link to components pdf]
+(https://github.com/DesignAndMake/CraftCNC/wiki/PDF-documents)
