@@ -3,6 +3,7 @@
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
+
 |QTY	|Electronics 	|Total	|Websites
 
 |1	|Emergency stop button	|2.9	|http://www.ebay.co.uk/itm/271929380606?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
