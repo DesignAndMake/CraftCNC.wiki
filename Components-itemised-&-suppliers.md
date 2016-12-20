@@ -101,4 +101,5 @@
 |	6			|	PTFE glides for base of machine	|	4.14			|	https://www.amazon.co.uk/gp/product/B002NQ7FJI/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
 					Total	||88.82			|	
 
-
+[Link to Printed components PDF]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/FixturesAndFittings.pdf)
