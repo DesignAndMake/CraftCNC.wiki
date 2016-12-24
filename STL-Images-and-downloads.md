@@ -132,9 +132,6 @@ Quantity 2
 
 [Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/M%26BS%20motor%20and%20baring%20support.stl)
 
-
-(https://github.com/DesignAndMake/CraftCNC/wiki/STL-Images-and-downloads#mbs-motor-and-baring-support)
-
 Quantity 1
 
 ![M%26BS%20motor%20and%20baring%20support]
