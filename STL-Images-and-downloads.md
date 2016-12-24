@@ -27,7 +27,7 @@
 17. [SGSR rear right safety guard bracket short](#sgsr-rear-right-safety-guard-bracket-short)
 18. [VO vacuum outer fitting](#vo-vacuum-outer-fitting)
 19. [Vi vacuum inner fitting](#vi-vacuum-inner-fitting)
-20. [XAR x axis rack](#XAR-x-axis-rack)
+20. [XAR x axis rack](#xar-x-axis-rack)
 21. [YAR Y axis rack](#yar-y-axis-rack)
 22. [ZASL Z axis support left](#zasl-z-axis-support-left)
 23. [ZASR Z axis support right](#ZASR-Z-axis-support-right)
