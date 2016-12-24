@@ -18,7 +18,7 @@
 8. [DTBF dremel top bracket front](#dtbf dremel-top-bracket-front)
 9. [GH gear housing](#gh-gear-housing) 
 10. [LST limit switch toggle](#lst-limit-switch-toggle)
-11. [MB&S motor and baring support](#mb&s-motor-and-baring-support)
+11. [MB&S motor and baring support](#mbs-motor-and-baring-support)
 12. [PCL panel clip left](#pcl-panel-clip-left)
 13. [PCR panel clip right](#pcr-panel-clip-right)
 14. [PS power socket support long](#ps-power-socket-support-long)
@@ -131,6 +131,9 @@ Quantity 2
 ##MB&S motor and baring support
 
 [Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/M%26BS%20motor%20and%20baring%20support.stl)
+
+
+(https://github.com/DesignAndMake/CraftCNC/wiki/STL-Images-and-downloads#mbs-motor-and-baring-support)
 
 Quantity 1
 
@@ -262,4 +265,3 @@ Quantity 1
 
 ![ZK%20Z%20axis%20knob]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/ZK%20Z%20axis%20knob.PNG)
-
