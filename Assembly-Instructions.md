@@ -339,7 +339,7 @@ Fig 42
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig42.png)
 
 Push fit BSC bearing support caps onto rails after inserting through bearing blocks. Offer up the YR panel to machine, engage gears and align all fixing holes and finally 8xM4x25 insert bolts.
-> Note: push fit the BSC supports onto the 8mm rails before assembly as these will be a very tight fit. Engage gears first, aligh supports and fit the bolts.
+> Note: push fit the BSC supports onto the 8mm rails before assembly as these will be a very tight fit. Engage gears first, align supports and fit the bolts.
 
 Fig 43
 
