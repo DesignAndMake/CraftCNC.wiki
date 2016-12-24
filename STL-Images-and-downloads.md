@@ -30,7 +30,7 @@
 20. [XAR x axis rack](#xar-x-axis-rack)
 21. [YAR Y axis rack](#yar-y-axis-rack)
 22. [ZASL Z axis support left](#zasl-z-axis-support-left)
-23. [ZASR Z axis support right](#ZASR-Z-axis-support-right)
+23. [ZASR Z axis support right](#zasr-Z-axis-support-right)
 24. [ZBSH z axis ball screw holder](#zbsh-z-axis-ball-screw-holder)
 25. [ZK Z axis knob](#zk-z-axis-knob)
 
