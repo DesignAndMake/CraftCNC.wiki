@@ -67,29 +67,29 @@
 
 | QTY   | 	Fixtures_and_Fittings | 	Total_GDP	 |		Websites|
 | ------------- | :------------|-----------:|:-----------|
-|	2			|	M6 x 70mm bolts	|	0.2			|	any hardwatr store
-|	10			|	M6 x 50mm bolts	|	2			|	any hardwatr store
-|	2			|	M6 x 30mm bolts	|	0.4			|	any hardwatr store
-|	8			|	M6 x 20mm bolts	|	1.6			|	any hardwatr store
-|	4			|	M4 x 40mm bolts	|	0.8			|	any hardwatr store
-|	12			|	M4 x 25mm bolts 	|	2.4			|	any hardwatr store
-|	28			|	M4 x 20mm bolts	|	5.6			|	any hardwatr store
-|	36			|	M4 x 12mm bolts	|	3.6			|	any hardwatr store
-|	9			|	M3 x 20mm bolts	|	0.9			|	any hardwatr store
-|	8			|	M3 x 15mm bolts	|	0.8			|	any hardwatr store
-|	4			|	M3 x 12mm bolts	|	0.4			|	any hardwatr store
-|	6			|	M3 x 10mm bolts	|	0.6			|	any hardwatr store
-|	6			|	M2 x 19mm bolts	|	0.6			|	any hardwatr store
-|	4			|	M8 domed nuts	|	2.4			|	any hardwatr store
-|	6			|	M6 hexagonal lock nuts	|	0.3			|	any hardwatr store
-|	16			|	M6 square nuts	|	0.8			|	any hardwatr store
-|	32			|	M4 Hexagonal nuts	|	0.96			|	any hardwatr store
-|	31			|	M3 Hexagonal nuts	|	0.62			|	any hardwatr store
-|	6			|	M2 Hexagonal nuts	|	0.12			|	any hardwatr store
-|	12			|	M8 large washers	|	0.24			|	any hardwatr store
-|	14			|	M6 small washers	|	0.14			|	any hardwatr store
-|	10			|	M3 washers	|	0.1			|	any hardwatr store
-|	6			|	M2 Washers	|	0.06			|	any hardwatr store
+|	2			|	M6 x 70mm bolts	|	0.2			|	any hardware store
+|	10			|	M6 x 50mm bolts	|	2			|		any hardware store
+|	2			|	M6 x 30mm bolts	|	0.4			|		any hardware store
+|	8			|	M6 x 20mm bolts	|	1.6			|		any hardware store
+|	4			|	M4 x 40mm bolts	|	0.8			|		any hardware store
+|	12			|	M4 x 25mm bolts 	|	2.4			|		any hardware store
+|	28			|	M4 x 20mm bolts	|	5.6			|		any hardware store
+|	36			|	M4 x 12mm bolts	|	3.6			|		any hardware store
+|	9			|	M3 x 20mm bolts	|	0.9			|		any hardware store
+|	8			|	M3 x 15mm bolts	|	0.8			|		any hardware store
+|	4			|	M3 x 12mm bolts	|	0.4			|		any hardware store
+|	6			|	M3 x 10mm bolts	|	0.6			|		any hardware store
+|	6			|	M2 x 19mm bolts	|	0.6			|	any hardware store
+|	4			|	M8 domed nuts	|	2.4			|	any hardware store
+|	6			|	M6 hexagonal lock nuts	|	0.3			|	any hardware store
+|	16			|	M6 square nuts	|	0.8			|	any hardware store
+|	32			|	M4 Hexagonal nuts	|	0.96			|	any hardware store
+|	31			|	M3 Hexagonal nuts	|	0.62			|		any hardware store
+|	6			|	M2 Hexagonal nuts	|	0.12			|		any hardware store
+|	12			|	M8 large washers	|	0.24			|		any hardware store
+|	14			|	M6 small washers	|	0.14			|		any hardware store
+|	10			|	M3 washers	|	0.1			|		any hardware store
+|	6			|	M2 Washers	|	0.06			|	any hardware store
 |	2			|	8mm Threaded rod 295mm	|	2			|	https://www.amazon.co.uk/Silver-Stainless-Steel-Threaded-Stock/dp/B00E0G1OO6/ref=sr_1_1?ie=UTF8&qid=1480439465&sr=8-1&keywords=8mm+threaded+bar
 |	12			|	Bearing blocks	|	24			|	http://ooznest.co.uk/index.php
 |	2			|	Pinion gear	|	4.08			|	http://www.ebay.co.uk/itm/291889849109?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
