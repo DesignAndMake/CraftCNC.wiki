@@ -102,4 +102,4 @@
 					Total	||88.82			|	
 
 [Link to Printed components PDF]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/FixturesAndFittings.pdf)
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/STL%20mesh%20list.pdf)
