@@ -364,7 +364,7 @@ Fig 45
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig45.png)
 
 Fit 6xM6x50mm bolts and nuts through YB and YT. Use a washer top and bottom of machine and assemble finger tight for now.
-> Note: the 50mm bolts may protrude through the bottom of the machine further that the PTFE feet. Either reduce the lengr of the bolt or sim[ly add an extra washer on the top of the assembly.
+> Note: the 50mm bolts may protrude through the bottom of the machine further that the PTFE feet. Either reduce the length of the bolt or simply add an extra washer on the top of the assembly.
 
 Fig 46
 
