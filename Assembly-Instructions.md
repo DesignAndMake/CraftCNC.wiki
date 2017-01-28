@@ -1,6 +1,6 @@
 #Assembly instructions D1 CNC
 The machinable footprint is approx.180x160x60
-Total machine size is approx 300x450x460
+Total machine size is approx 300x450x460 XYZ
 
 1. [‘C’ Section Assembly](#c-section-assembly)
 2. [‘Y’ Axis Section](#y-axis-section)
