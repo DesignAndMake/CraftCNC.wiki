@@ -74,6 +74,7 @@
 |	4			|	M4 x 40mm bolts	|	0.8			|		any hardware store
 |	12			|	M4 x 25mm bolts 	|	2.4			|		any hardware store
 |	28			|	M4 x 20mm bolts	|	5.6			|		any hardware store
+|	16			|	M4 x 15mm bolts	|	5.6			|		any hardware store
 |	36			|	M4 x 12mm bolts	|	3.6			|		any hardware store
 |	9			|	M3 x 20mm bolts	|	0.9			|		any hardware store
 |	8			|	M3 x 15mm bolts	|	0.8			|		any hardware store
