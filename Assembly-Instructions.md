@@ -643,7 +643,7 @@ Fig78
 ![Fig 78]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig78.png)
 
-Select ZFP front panel, 4x bearing blocks, 16xM4x20mm bolts
+Select ZFP front panel, 4x bearing blocks, 16xM4x15mm bolts
 
 Fig 79
 
