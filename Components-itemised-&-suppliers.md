@@ -67,10 +67,10 @@
 
 | QTY   | 	Fixtures_and_Fittings | 	Total_GDP	 |		Websites|
 | ------------- | :------------|-----------:|:-----------|
-|	2			|	M6 x 70mm roof bolts	|	0.2			|	any hardware store
-|	10			|	M6 x 50mm roof bolts	|	2			|		any hardware store
-|	2			|	M6 x 30mm roof bolts	|	0.4			|		any hardware store
-|	8			|	M6 x 20mm roof bolts	|	1.6			|		any hardware store
+|	2			| M6 x 70mm roof bolts	|	0.2			|	any hardware store
+|	10			| M6 x 50mm roof bolts	|	2			|		any hardware store
+|	2			| M6 x 30mm roof bolts	|	0.4			|		any hardware store
+|	8			| M6 x 20mm roof bolts	|	1.6			|		any hardware store
 |	4			|	M4 x 40mm bolts	|	0.8			|		any hardware store
 |	12			|	M4 x 25mm bolts 	|	2.4			|		any hardware store
 |	28			|	M4 x 20mm bolts	|	5.6			|		any hardware store
