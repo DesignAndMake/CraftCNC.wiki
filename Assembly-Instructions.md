@@ -162,6 +162,11 @@ Fig 17
 Select Panel (YB, YBP, YF, YM) 6 CS corner supports, USB fixture, Power socket and PS holder 4xM3x20mm bolts/nuts and the Stop button
 
 Fig 17a 
+![Fig 17a]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig17a.png)
+
+> Note: This is (PS) power socket holder for clip terminal block option, see image.
+
 ![Fig 17c]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig17c.png)
 
