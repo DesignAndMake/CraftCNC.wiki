@@ -22,7 +22,7 @@
 12. [PCL panel clip left](#pcl-panel-clip-left)
 13. [PCR panel clip right](#pcr-panel-clip-right)
 14. [PS power socket support long](#ps-power-socket-support-long)
-14a. [PS2 alternative power socket support long](#ps-power-socket-support-long)
+14a.  [PS2 alternative power socket support long](#ps-power-socket-support-long)
 15. [SGS corner safety guard supports](#sgs-corner-safety-guard-supports)
 16. [SGSL rear left safety guard bracket short](#sgsl-rear-left-safety-guard-bracket-short) 
 17. [SGSR rear right safety guard bracket short](#sgsr-rear-right-safety-guard-bracket-short)
