@@ -22,6 +22,7 @@
 12. [PCL panel clip left](#pcl-panel-clip-left)
 13. [PCR panel clip right](#pcr-panel-clip-right)
 14. [PS power socket support long](#ps-power-socket-support-long)
+14a.[PS2 power socket support long](#ps-power-socket-support-long)
 15. [SGS corner safety guard supports](#sgs-corner-safety-guard-supports)
 16. [SGSL rear left safety guard bracket short](#sgsl-rear-left-safety-guard-bracket-short) 
 17. [SGSR rear right safety guard bracket short](#sgsr-rear-right-safety-guard-bracket-short)
@@ -164,13 +165,23 @@ Quantity 1
 ![PS power socket support long]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/PS%20power%20socket%20support%20long.PNG)
 
+##PS2 alternative power socket support long
+
+[Download this model
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/PS2%20power%20socket%20support%20long.stl)
+
+Quantity 1
+
+![PS power socket support long]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/PS2%20alternative%20power%20socket%20support%20long.PNG)
+
 ##SGS corner safety guard supports
 
 [Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/SGS%20corner%20safety%20guard%20supports.stl)
 
 Quantity 2
 
-![SGS%20corner%20safety%20guard%20supports]
+![SGS%20corner%20safety%20guard%20supports.PNG]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20component%20images/SGS%20corner%20safety%20guard%20supports.PNG)
 
 ##SGSL rear left safety guard bracket short
