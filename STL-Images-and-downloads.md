@@ -167,7 +167,7 @@ Quantity 1
 
 ##PS2 alternative power socket support long
 
-[Download this model
+[Download this model]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/PS2%20power%20socket%20support%20long.stl)
 
 Quantity 1
