@@ -10,4 +10,5 @@
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/Electrical%20components.pdf)
 
 
-[Download Assembly instructions PDF here](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/AssemblyInstructions.pdf)
+[Download Assembly instructions PDF here]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/assembly%20instructions.pdf)
