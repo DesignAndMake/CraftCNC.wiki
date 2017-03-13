@@ -164,7 +164,8 @@ Select Panel (YB, YBP, YF, YM) 6 CS corner supports, USB fixture, Power socket a
 Fig 17a 
 ![Fig 17c]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig17c.png)
-Note: This is an alternative power socket holder (PS2) for screw terminal block option, see image.
+
+> Note: This is an alternative power socket holder (PS2) for screw terminal block option, see image.
 
 Fig 18
 
