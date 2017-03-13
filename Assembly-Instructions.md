@@ -159,7 +159,7 @@ Fig 17
 ![Fig 18]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig18.png)
 
-Select Panel (YB, YBP, YF, YM) 6 CS corner supports, USB fixture, Power socket and PS holder 4xM3x20mm bolts/nuts and the Stop button
+Select Panel (YB, YBP, YF, YM) 6 CS corner supports, USB fixture, Power socket and PS or PS2 holder (according to the power plug used... see options below)  4xM3x20mm bolts/nuts and the Stop button.
 
 Fig 17a 
 ![Fig 17a]
