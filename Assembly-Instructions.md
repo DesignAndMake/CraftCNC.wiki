@@ -166,7 +166,7 @@ Fig 17a
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig17a.png)
 
 > Note: This is (PS) power socket holder for clip terminal block option, see image and STL dounload.
-* Go to [STL files download page](https://github.com/DesignAndMake/CraftCNC/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/PS%20power%20socket%20support%20long.stl)
+* Go to [STL files download page](https://github.com/DesignAndMake/CraftCNC/wiki/STL-Images-and-downloads#ps-power-socket-support-long)
 
 ![Fig 17c]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig17c.png)
