@@ -15,9 +15,9 @@ Download the the Vectric Trial Software Version and open the CVR layout design f
 * Download Layout   [ Vectric CRV layout files] (https://github.com/DesignAndMake/CraftCNC/wiki/Vectric-CVR-files)
 
 
-##Self-build CNC 
+## Self-build CNC 
 ### Celtic Pill Box Design Project
-[![Self-build CNC]
+![Self-build CNC]
 (http://img.youtube.com/vi/UvuQTD8vLA8/0.jpg)]
 (https://youtu.be/UvuQTD8vLA8)
 
