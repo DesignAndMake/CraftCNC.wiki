@@ -1,4 +1,4 @@
-##Welcome to the CraftCNC Wiki##
+##  Welcome to the CraftCNC Wiki ##
 
 If you want to build your own machine follow these steps:
 
