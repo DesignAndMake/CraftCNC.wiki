@@ -17,8 +17,7 @@ Download the the Vectric Trial Software Version and open the CVR layout design f
 
 ## Self-build CNC 
 ### Celtic Pill Box Design Project
-![Self-build CNC]
-(http://img.youtube.com/vi/UvuQTD8vLA8/0.jpg)]
+[![Self-build CNC](http://img.youtube.com/vi/UvuQTD8vLA8/0.jpg)]
 (https://youtu.be/UvuQTD8vLA8)
 
 ...more projects to follow shortly
