@@ -14,7 +14,7 @@
 5. [ADG Drive gear 58 tooth gear and 22 gear](#dg-drive-gear-58-tooth-gear-and-22-gear)
 6. [DTBA dremel holder top bracket adjuster](#dtba-dremel-holder-top-bracket-adjuster)
 7. [DTBB dremel holder top bracket back](#dtbb-dremel-holder-top-bracket-back)
-8. [DTBF dremel top bracket front](#dtbf dremel-top-bracket-front)
+8. [DTBF dremel top bracket front](#dtbf-dremel-top-bracket-front)
 9. [GH gear housing](#gh-gear-housing) 
 10. [LST limit switch toggle](#lst-limit-switch-toggle)
 11. [MB&S motor and baring support](#mbs-motor-and-baring-support)
