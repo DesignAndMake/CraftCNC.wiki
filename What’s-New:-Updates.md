@@ -9,3 +9,5 @@ This alternative power plug has a screw terminal for the power connections. It i
 * Go to [Download all STL files](https://github.com/DesignAndMake/CraftCNC/wiki/STL-Images-and-downloads)
 
 * Go to [Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/PS2%20power%20socket%20support%20long.stl)
+
+* Go to [link to component list] |1	|Solderless power socket 	|4.09	|http://www.maplin.co.uk/search?text=power+socket+2.1&x=0&y=0
