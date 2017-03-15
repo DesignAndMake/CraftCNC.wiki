@@ -12,4 +12,4 @@ This alternative power plug has a screw terminal for the power connections. It i
 
 * Go to [link to component list](http://www.maplin.co.uk/search?text=power+socket+2.1&x=0&y=0)
 
- * Go to [Link to total cost of all items](https://github.com/DesignAndMake/CraftCNC/wiki/Component-Costs-(Approx))
+ * Go to [Link to total cost of all items](https://github.com/DesignAndMake/CraftCNC/wiki/Components-itemised-&-suppliers)
