@@ -1,5 +1,4 @@
-[Link to total cost of all items]
-(https://github.com/DesignAndMake/CraftCNC/wiki/Component-Costs-(Approx))
+[Link to total cost of all items](https://github.com/DesignAndMake/CraftCNC/wiki/Component-Costs-(Approx))
 
 
 
