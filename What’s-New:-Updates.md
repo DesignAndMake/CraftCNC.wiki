@@ -6,6 +6,7 @@ This alternative power plug has a screw terminal for the power connections. It i
 ![Fig 17c] 
 
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig17c.png)
+
 > Note: This is an alternative power socket holder (PS2) for screw terminal block option, see image and STL download.
 * Go to [Assembly instructions](https://github.com/DesignAndMake/CraftCNC/wiki/Assembly-Instructions)
 * Go to [Download all STL files](https://github.com/DesignAndMake/CraftCNC/wiki/STL-Images-and-downloads)
