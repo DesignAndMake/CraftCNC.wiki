@@ -2,3 +2,8 @@ What’s New: Updates
 ## 14-03-2017
 Option added for a different power plug holder.
 This alternative power plug has a screw terminal for the power connections. It is a little cheaper and seems to be more ready available… see links to the update here:
+
+![Fig 17c](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig17c.png)
+
+> Note: This is an alternative power socket holder (PS2) for screw terminal block option, see image and STL download.
+* Go to [Download all STL files](https://github.com/DesignAndMake/CraftCNC/wiki/STL-Images-and-downloads)
