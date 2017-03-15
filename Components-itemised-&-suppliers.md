@@ -22,8 +22,7 @@
 |1	|1 x led lighting strip.	|2.39	|http://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR5.TRC2.A0.H0.TRS0&_nkw=flexible+led+strip&_sacat=0
 	|Total	|162.83	
 
-[Link to Electrical PDF]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/ElectricalComponents.pdf)
+[Link to Electrical PDF](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/ElectricalComponents.pdf)
 
 | QTY       | 	Plastic_Acrylic_Sheets | Total_GDP  | Websites|
 | ------------- |:----------------------------:| ------------:|-----------|
@@ -62,8 +61,7 @@
 |	1	|	ZK	|	‘Z’ axis knob	|	0.0924	|	6.6	|	
 |		|		|	Total	|	11.4604	|	818.6	|	
 
-[Link to Printed components PDF]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/STLMeshList.pdf)
+[Link to Printed components PDF](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/STLMeshList.pdf)
 
 | QTY   | 	Fixtures_and_Fittings | 	Total_GDP	 |		Websites|
 | ------------- | :------------|-----------:|:-----------|
