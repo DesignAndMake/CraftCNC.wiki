@@ -1,5 +1,5 @@
 
-##Getting started.
+## Getting started.
 
 Welcome to craft CNC website. 
 
@@ -13,5 +13,4 @@ We welcome your feedback and any improvements you may like to contribute to the 
 
 * [Home] (https://github.com/DesignAndMake/CraftCNC/wiki)
 
-![purple%20cover%20machine.PNG]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/purple%20cover%20machine.PNG)
+![purple%20cover%20machine.PNG](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/purple%20cover%20machine.PNG)
