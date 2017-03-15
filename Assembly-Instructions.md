@@ -1,4 +1,4 @@
-#Assembly instructions D1 CNC
+# Assembly instructions D1 CNC
 The machinable footprint is approx.180x160x60
 Total machine size is approx 300x450x460 XYZ
 
@@ -17,8 +17,8 @@ Front Cover
 ![front%20cover]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/front%20cover.png?raw=true)
 
-##‘C’ Section Assembly
-###Exploded View
+## ‘C’ Section Assembly
+### Exploded View
 
 ![c%20panels%201]
 (https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/c%20panels%201.png?raw=true)
