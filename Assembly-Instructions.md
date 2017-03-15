@@ -127,11 +127,11 @@ Insert both panels through the ‘C’ panels.
 
 [back to top](#c-section-assembly)
 
-##‘Y’ Axis Section
-###Exploded View
+## ‘Y’ Axis Section
+### Exploded View
 
 ![y%20axis%201](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/y%20axis%201.png?raw=true)
-###Exploded View
+### Exploded View
 ![y%20axis%202](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/y%20axis%202.png?raw=true)
 
 Fig 17
@@ -339,11 +339,11 @@ Attach PTFE self adhesive feet to the base of machine.
 
 [back to top](#c-section-assembly)
 
-##‘X’ Axis Section
-###Exploded View
+## ‘X’ Axis Section
+### Exploded View
 
 ![x%20axis%201](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/x%20axis%201.png?raw=true)
-###Exploded View
+### Exploded View
 ![x%20axis%202](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/x%20axis%202.png?raw=true)
 
 Fig 47
@@ -557,10 +557,10 @@ Fig 77
 
 [back to top](#c-section-assembly)
 
-##‘Z’ Axis Section
-###Exploded View
+## ‘Z’ Axis Section
+### Exploded View
 ![z%20axis%201](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/z%20axis%201.png?raw=true)
-###Exploded View
+### Exploded View
 ![z%20axis%202](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/z%20axis%202.png?raw=true)
 
 Fig78
@@ -801,11 +801,11 @@ Fig 114
 
 [back to top](#c-section-assembly)
 
-##Electronics Section
-###Exploded View
+## Electronics Section
+### Exploded View
 
 ![electronics%201](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/electronics%201.png?raw=true)
-###Exploded View
+### Exploded View
 ![electronics%202](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/electronics%202.png?raw=true)
 
 Fig 115
@@ -919,23 +919,23 @@ Fig 132
 Reassemble bottom panel and finger tighten nuts.
 > Note: Either at this point or prior It is important to flash the Arduino with the Grbl controller and test the machine operation... see appendix B.
 
-### **See Appendix B**
+###  **See Appendix B**
 
 Fig 133
 
 ![Fig 133](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig133.png)
 
 Install the control software and adjust the machine control files as indicated in appendix ‘C’.
-### **See appendix C**
+###  **See appendix C**
 
 #Assembly instructions
 
 [back to top](#c-section-assembly)
 
-##Machine Covers And Dremel Fixture Assembly
-###Exploded View
+## Machine Covers And Dremel Fixture Assembly
+### Exploded View
 ![back%20covers%201](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/back%20covers%201.png?raw=true)
-###Exploded View
+### Exploded View
 ![back%20covers%202](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/back%20covers%202.png?raw=true)
 
 Fig 134
@@ -1209,7 +1209,7 @@ Tighten the 4 bolts on the X axis index table.
 
 [back to top](#c-section-assembly)
 
-##Appendix A
+## Appendix A
 #G Shield PCB and 8pin connector instructions
 
 ![Fig A1](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A1.png)
@@ -1246,7 +1246,7 @@ Now refer back to Fig 124 in the electrical assembly instructions
 
 [back to top](#c-section-assembly)
 
-##Appendix D
+## Appendix D
 #Index Table Alignment.
 > Note: Before starting this section refer to fig 161 to 163 in the main assembly instructions and then continue with this section.
 
@@ -1284,7 +1284,7 @@ Fig D5
 Carefully tighten the 4 bolts on the index table.
 > Note: ensure the nut does not impede the bearing blocks see Fig 77
 
-#The finished machine.
+# The finished machine.
 
 [back to top](#c-section-assembly)
 
