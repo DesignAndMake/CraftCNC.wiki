@@ -19,8 +19,7 @@ Front Cover
 ## ‘C’ Section Assembly
 ### Exploded View
 
-![c%20panels%201]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/c%20panels%201.png?raw=true)
+![c%20panels%201](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/c%20panels%201.png?raw=true)
 
 
 Fig1
