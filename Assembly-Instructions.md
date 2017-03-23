@@ -851,8 +851,7 @@ The assembled boards should look like this.
 
 Fig121a
 
-![Fig 121a]
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig121a.PNG)
+![Fig 121a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig121a.PNG)
 
 > Note: All Jumpers should be removed to achieve 8 micro steps. See image
 
