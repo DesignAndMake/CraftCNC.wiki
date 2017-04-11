@@ -19,7 +19,7 @@ Download the the Vectric Trial Software Version and open the CVR layout design f
 ### Limerick Lane Project
 [![Self-build CNC](http://img.youtube.com/vi/UvuQTD8vLA8/0.jpg)](https://youtu.be/UvuQTD8vLA8)
 
-[![self-build CNC](http://img.youtube.com/be/QXvJ5oiLjoc)]( https://youtu.be/QXvJ5oiLjoc)
+[![self-build CNC](http://img.com/vi/QXvJ5oiLjoc)]( https://youtu.be/QXvJ5oiLjoc)
 
 https://i.ytimg.com/vi/QXvJ5oiLjoc/default.jpg?v=58ece4e6&sqp=CKz9s8cF&rs=AOn4CLCeCNcUHor_oSSKkF6EblCBqxeb2g
 
