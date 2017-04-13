@@ -591,7 +591,7 @@ See fig 81a  for update on both the antibacklash nut and ZBSH revised fixture
 Select ZBSH ball screw bearing holder, 2x ball screw nuts,4xM3x19mm bolts and 8 nuts.
 > Note the second brass nut is to remove back lach that may occur in the z axis.
 
-Fig 81
+Fig 81a
 
 ![Fig 81a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig81a.png)
 
