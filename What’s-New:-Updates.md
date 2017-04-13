@@ -19,6 +19,8 @@ The STL models have been updated… see links to the update below:
 
 ![Fig 81a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/Fig81a.png)
 
+* Go to [Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/M%26BS%20motor%20and%20baring%20support.stl)
+
 ![Fig 84a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/Fig84a.png)
 
 * Go to [Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/ZBSH%20z%20axis%20ball%20screw%20holder.stl)
