@@ -625,7 +625,7 @@ Fig84a
 
 ![Fig 84a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/Fig84a.png)
 
-> Note The latest M&BS motor support bracket superseds the previous fixture.
+> Note The latest M&BS motor support bracket supersedes the previous fixture.
 
 Fig 85
 
