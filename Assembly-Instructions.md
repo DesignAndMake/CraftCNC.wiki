@@ -596,9 +596,9 @@ Fig 81a
 ![Fig 81a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/Fig81a.png)
 
 Select ZBSH ball screw bearing holder, anti-backlash assembly ,4xM3x19mm bolts and 4 nuts. 
-> Note the alternative anti-backlash assembly or the double brass nut option can be used with the ball screw, however the new ZBSH holder has been improved and superceeds the previous holder. If using the anti backlash option continue to Fig 84
-
+> Note the alternative anti-backlash assembly or the double brass nut option can be used with the ball screw, however the new ZBSH holder has been improved and supersedes the previous holder. If using the anti-backlash option continue to Fig 84
 Fig 82
+
 
 ![Fig 82](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig82.png)
 
