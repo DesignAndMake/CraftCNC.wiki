@@ -12,6 +12,7 @@ This alternative power plug has a screw terminal for the power connections. It i
 
  * Go to [Link to itemised component list (alternative solderless power socket)](https://github.com/DesignAndMake/CraftCNC/wiki/Components-itemised-&-suppliers)
 
+What’s New: Updates
 
 ## 13-04-2017
 Option added for stronger motor and ball screw holders and an option to use the anti-backlash nut for the Z axis ball screw.
