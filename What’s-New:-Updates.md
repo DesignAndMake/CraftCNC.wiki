@@ -11,3 +11,12 @@ This alternative power plug has a screw terminal for the power connections. It i
 * Go to [Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/PS2%20power%20socket%20support%20long.stl)
 
  * Go to [Link to itemised component list (alternative solderless power socket)](https://github.com/DesignAndMake/CraftCNC/wiki/Components-itemised-&-suppliers)
+
+
+## 13-04-2017
+Option added for stronger motor and ball screw holders and an option to use the anti-backlash nut for the Z axis ball screw.
+The STL models have been updated… see links to the update below:
+
+![Fig 81a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/Fig81a.png)
+
+![Fig 84a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/Fig84a.png)
