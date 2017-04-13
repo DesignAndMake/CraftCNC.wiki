@@ -21,9 +21,12 @@ The STL models have been updated… see links to the update below:
 
 ![Fig 84a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/Fig84a.png)
 
+* Go to [Download this model]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/ZBSH%20z%20axis%20ball%20screw%20holder.stl)
+
 > Note: This is a link to alternative holders (ZBSH and M&BS) for 'Z' axis ball screw nut support and 'Z' axis motor holder, see image and STL download.
 * Go to [Assembly instructions Fig 81a and Fig 84a](https://github.com/DesignAndMake/CraftCNC/wiki/Assembly-Instructions)
 * Go to [Download all STL files](https://github.com/DesignAndMake/CraftCNC/wiki/STL-Images-and-downloads)
-* Go to [Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/PS2%20power%20socket%20support%20long.stl)
+
 
  * Go to [Link to itemised component list (anti-backlash nut)] to follow shortly
