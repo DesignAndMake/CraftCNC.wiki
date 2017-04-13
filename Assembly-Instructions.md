@@ -583,6 +583,7 @@ Attach the bearing blocks.
 Note: insert 8mm rail whilst tightening bolts.
 
 Fig 81
+
 See fig 81a  for update on both the antibacklash nut and ZBSH revised fixture
 
 ![Fig 81](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig81.png)
