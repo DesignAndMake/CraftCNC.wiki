@@ -613,10 +613,20 @@ Drop the second brass nut onto the upstanding bolts. Offer the whole unit to the
 
 Fig84
 
+See fig 84a for the latest update to M&BS fixture.
+
 ![Fig 84](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/fig84.png)
 
 Select stepper motor (total lead screw length required=175mm) M&BS motor support, 4xM3x10mm bolts with washers and 2xM4x25mm bolts and nuts.
 See Fig83>Fig85 before fitting whole unit to ZFP panel
+
+
+Fig84a
+
+![Fig 84a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/Fig84a.png)
+
+> Note The latest M&BS motor support bracket superceeds the previous fixture.
+
 
 Fig 85
 
