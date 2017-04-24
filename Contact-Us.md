@@ -7,4 +7,4 @@ If you have an image of your own D1 CNC you can share with us, we will add to ou
 
 | |Contact us. |  | Our email address |
 | ------------- |:----------------------------:| ------------:|:-----------|
-||Enter your name and email address 	|2.9	|http://www.ebay.co.uk/itm/271929380606?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
+||Enter your name and email address 	|	|
