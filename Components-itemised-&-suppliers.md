@@ -21,7 +21,7 @@
 |1	|G Shield PCB board	|59	|http://www.ebay.co.uk/itm/161938185410?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
 |1	|Arduino Uno PCB board	|18.05	|http://uk.farnell.com/arduino-org/a000066/arduino-uno-evaluation-board/dp/2075382?MER=bn_search_1TP_SearchNB_1
 |1	|1 x led lighting strip.	|2.39	|http://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR5.TRC2.A0.H0.TRS0&_nkw=flexible+led+strip&_sacat=0
-	|Total	|167.82
+|	|Total	|167.82 |
 
 [Link to Electrical PDF](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/ElectricalComponents.pdf)
 
