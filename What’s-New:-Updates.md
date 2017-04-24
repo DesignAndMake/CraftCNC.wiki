@@ -31,4 +31,4 @@ The STL models have been updated… see links to the update below:
 * Go to [Download all STL files](https://github.com/DesignAndMake/CraftCNC/wiki/STL-Images-and-downloads)
 
 
- * Go to [Link to itemised component list (anti-backlash nut)] to follow shortly
+ * Go to [Link to itemised component list (anti-backlash nut)](https://github.com/DesignAndMake/CraftCNC/wiki/Components-itemised-&-suppliers)
