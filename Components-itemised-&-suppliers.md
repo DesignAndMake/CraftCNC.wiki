@@ -99,6 +99,6 @@
 |	6			|	8mm ground steel bars 2x150mm, 2x230mm and 2x270mm	|	24			|	http://ooznest.co.uk/3D-Printer-Mechanical-Parts/Rods/Hardened-Steel-Smooth-Rods
 |	1			|	Roll of mounting tape	|	1			|	http://www.ebay.co.uk/itm/1-X-5M-Double-Sided-Strong-Sticky-Self-Adhesive-Foam-Tape-Mounting-Fixing-PadHGG/191920025101?_trksid=p2045573.c100508.m3226&_trkparms=aid%3D555014%26algo%3DPL.DEFAULT%26ao%3D1%26asc%3D38661%26meid%3Db69f6514fef848d8b9b760ddbe89bae9%26pid%3D100508%26rk%3D1%26rkt%3D1%26
 |	6			|	PTFE glides for base of machine	|	4.14			|	https://www.amazon.co.uk/gp/product/B002NQ7FJI/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
-					Total	||88.82			|	
+	|				Total	||88.82	|		|	
 
 [Link to Printed components PDF](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/STL%20mesh%20list.pdf)
