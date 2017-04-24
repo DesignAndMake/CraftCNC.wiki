@@ -5,6 +5,6 @@ We would like to hear from you if you have already built a D1 CNC machine from o
 If you have an image of your own D1 CNC you can share with us, we will add to our machine gallery to inspire others to get involved.
 
 
-| |Contact us. |  |  |
+| |Contact us. |  |  
 | ------------- |:----------------------------:| ------------:|
 ||[Enter your name and email address](mailto:craftcnc@vectric.com) 	|
