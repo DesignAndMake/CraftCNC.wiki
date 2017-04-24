@@ -60,7 +60,7 @@
 |	1	|	ZASR	|	‘Z’ axis support right	|	0.84	|	60	|	
 |	1	|	ZBSH	|	‘Z’ axis ball screw holder	|	0.1932	|	13.8	|	
 |	1	|	ZK	|	‘Z’ axis knob	|	0.0924	|	6.6	|	
-|		|		|	Total	|	11.4604	|	818.6	|	
+|		|		|	Total	|	11.46	|	818.6	|	
 
 [Link to Printed components PDF](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/PDFs/STLMeshList.pdf)
 
