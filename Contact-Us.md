@@ -1,4 +1,4 @@
-contact us
+###  SUBSCRIBE
 
 
 | QTY       | Electronics_Components_list | Total_GDP  | Websites |
