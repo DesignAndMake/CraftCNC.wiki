@@ -6,5 +6,5 @@ If you have an image of your own D1 CNC you can share with us, we will add to ou
 
 
 | |Contact us. |  |  |
-| ------------- |:----------------------------:| ------------:|:-----------|
+| ------------- |:----------------------------:| ------------:|
 ||[Enter your name and email address](mailto:craftcnc@vectric.com) 	|
