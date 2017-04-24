@@ -3,10 +3,10 @@
 | ------------- |:-------------:| -----:|
 |Totals	|Fixtures and fittings	|88.82
 |Totals	|Plastic sheets (Perspex)	|87.76
-|Totals	|Electronics 	|162.83
+|Totals	|Electronics 	|167.82
 |Totals	|3D printed parts	|11.46
 |1	|Dremel 3000	|?
-| **Total** | **Inc VAT**        |**350.87** |
+| **Total** | **Inc VAT**        |**355.86** |
 
 
 [Link to itemised list of components](https://github.com/DesignAndMake/CraftCNC/wiki/Components-itemised-&-suppliers)
