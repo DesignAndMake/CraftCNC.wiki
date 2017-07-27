@@ -88,7 +88,8 @@ Quantity 1
 
 ## DTBB dremel holder top bracket back
 
-[Download this model](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/DBB%20dremel%20bottom%20bracket%20.stl)
+[Download this model]
+(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/STL%20infromation/D1%20STL%20files/DTBB%20dremel%20holder%20top%20bracket%20back.stl)
 
 Quantity 1
 
