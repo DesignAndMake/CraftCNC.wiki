@@ -16,9 +16,9 @@ Download the the Vectric Trial Software Version and open the CVR layout design f
 
 
 ## Self-build CNC 
-### Limerick Lane Project
+### Jewellery Box and Silver Pendant
 
-[![self-build CNC](http://img.youtube.com/vi/QXvJ5oiLjoc/0.jpg)]( https://youtu.be/QXvJ5oiLjoc)
+[![self-build CNC](https://youtu.be/Zaxm20WJti4)
 
 
 ...more projects to follow shortly
