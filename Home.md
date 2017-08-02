@@ -17,7 +17,7 @@ Download the the Vectric Trial Software Version and open the CVR layout design f
 
 ## Self-build CNC 
 ### Jewellery Box and Silver Pendant
-[![self-build CNC](https://www.youtube.com/edit?o=U&video_id=Zaxm20WJti4)
+[![self-build CNC](http://www.youtube.com/edit?o=U&video_id=Zaxm20WJti4)
 
 
 ...more projects to follow shortly
