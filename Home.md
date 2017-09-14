@@ -12,9 +12,9 @@ If you want to build your own machine follow these steps:
 ### Alternatively
 Download the the Vectric Trial Software Version and open the CVR layout design files directly.
 * Download Software [Vectric Trial Software](https://github.com/DesignAndMake/CraftCNC/wiki/Vectric-trial-software)
-* Download Layout   [Vectric CRV layout files](https://github.com/DesignAndMake/CraftCNC/wiki/Vectric-CVR-files)
+* Download Layout [Vectric CRV layout files](https://github.com/DesignAndMake/CraftCNC/wiki/Vectric-CVR-files)
 
-
+https://github.com/DesignAndMake/CraftCNC/wiki/Vectric-CRV-files
 
 ## Self-build CNC 
 ### Jewellery Box and Silver Pendant
