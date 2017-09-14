@@ -3,7 +3,7 @@
 This free software enables the user to download, preview Vectric 3D files, create tooling for models purchased from our store and run them on your CNC. There are some free sample models for you to try too.
 
 
-### DOWNLOAD FREE DESIGN & MAKE MACHINIST.
+### FREE DOWNLOAD, DESIGN & MAKE MACHINIST.
 
 Design & Make Machinist can be used to preview Vectric 3D Viewer files in a fully interactive virtual 3D environment on your own PC (XP SP3 or later). This allows you to see the quality and variety of the individual models in our store before you make your purchase.
 
