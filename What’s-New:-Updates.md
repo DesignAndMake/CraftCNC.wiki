@@ -33,6 +33,7 @@ The STL models have been updated… see links to the update below:
 
  * Go to [Link to itemised component list (anti-backlash nut)](https://github.com/DesignAndMake/CraftCNC/wiki/Components-itemised-&-suppliers)
 
+
 ### What’s New: Updates
 
 ## 14-09-2017
@@ -41,13 +42,5 @@ This replaces the previous 8.9 version and back dates to 8.5 version of the soft
 Updated the CRV file:
 * Download 5mm CRV Layout [5mm CRV Design files](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/Vectric%20CRV%20files/D1%20all%20vectors%205MM%20Material%2014-9-17.crv3d)
  
-This replaces the previous 8.9 version and back dates to 8.5 version of the software… see links to the update below:
-
-![Fig 81a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/Fig81a.png)
-
-## CRV files for 600x400 laser 
 
 
-* Download 10mm CRV Layout  [ 10mm CRV Design Files](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/Vectric%20CRV%20files/D1%20all%20vectors%2010MM%20Material.crv3d)
-
-* Download 5mm CRV Layout [5mm CRV Design files](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/Vectric%20CRV%20files/D1%20all%20vectors%205MM%20Material%2014-9-17.crv3d)
