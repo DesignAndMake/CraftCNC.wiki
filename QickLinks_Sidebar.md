@@ -1,0 +1,1 @@
+[Whats New](https://github.com/DesignAndMake/CraftCNC/wiki/What%E2%80%99s-New%3A-Updates/_edit)
