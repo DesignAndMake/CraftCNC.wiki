@@ -8,7 +8,7 @@ If you want to build your own machine follow these steps:
 * Download and install the control software
 * Grab a project from [Design & Make](http://designandmakeit.com/)
 * You're off!
-* _Note_: Check for updates: [What's New]
+* _Note_: Check for updates: [What's New](https://github.com/DesignAndMake/CraftCNC/wiki/What%E2%80%99s-New:-Updates)
 
 ### Alternatively
 Download the the Vectric Trial Software Version and open the CVR layout design files directly.
