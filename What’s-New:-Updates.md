@@ -40,7 +40,7 @@ The STL models have been updated… see links to the update below:
 ## CRV files for 600x400 laser 
 This replaces the previous 8.9 version and back dates to 8.5 version of the software… see links to the update below:
 
-Updated the CRV file:
+Updated CRV file:
 
 * Download 5mm CRV Layout [5mm CRV Design files](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/Vectric%20CRV%20files/D1%20all%20vectors%205MM%20Material%2014-9-17.crv3d)
  
