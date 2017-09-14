@@ -32,3 +32,11 @@ The STL models have been updated… see links to the update below:
 
 
  * Go to [Link to itemised component list (anti-backlash nut)](https://github.com/DesignAndMake/CraftCNC/wiki/Components-itemised-&-suppliers)
+
+### What’s New: Updates
+
+## 14-09-2017
+Updated the CRV file 
+The STL models have been updated… see links to the update below:
+
+![Fig 81a](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Assembly_Figures/Fig81a.png)
