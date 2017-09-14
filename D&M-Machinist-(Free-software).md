@@ -17,7 +17,6 @@ You are welcome to use these files as a sales tool to sell 3D design ideas to yo
 
 ![woodencarvedbird.png](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/Vectric%20CRV%20files/woodencarvedbird.png)
 
-(https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Graphics/D%26M%20Machinist.JPG)
 
 * [Design and Make Machinist software download](http://www.designandmake.com/index.php/software/)
 
