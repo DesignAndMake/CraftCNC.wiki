@@ -1,14 +1,23 @@
-# Vectric Trial software
+# Design and Make Machinist software
 
-## Download Vectric's fully functional Aspire trial software.
+This free software enables the user to download, preview Vectric 3D files, create tooling for models purchased from our store and run them on your CNC. There are some free sample models for you to try too.
 
-The trial version can be used to cut a selection of our extensive collection of Free Projects. These files can be opened, adjusted to suit your CNC setup and then saved to carve on your machine. 
 
-Step by step tutorials and videos are also available with onscreen simulation functionality too. 
+### DOWNLOAD FREE DESIGN & MAKE MACHINIST.
+
+Design & Make Machinist can be used to preview Vectric 3D Viewer files in a fully interactive virtual 3D environment on your own PC (XP SP3 or later). This allows you to see the quality and variety of the individual models in our store before you make your purchase.
+
+You can also find the associated Vectric 3D Model in our store for any preview you have previously downloaded using Machinist - simply open the saved preview file, click Next and follow the instructions.
+
+If you do not yet own any Vectric Machining software, Design & Make Machinist will allow you to create 3D toolpaths for any of the models you have purchased from our store.
+
+You are welcome to use these files as a sales tool to sell 3D design ideas to your customers. 
 
 ### Design and Machine with Vectric Software
 
 ![woodencarvedbird.png](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Hardware/Vectric%20CRV%20files/woodencarvedbird.png)
 
-* [Link to Vectric Aspire Trial Software](http://www.vectric.com/products/aspire/trial.html)
-* [Link to All Vectric Trial Software](http://www.vectric.com/downloads/trial-software.html)
+* [Design and Make Machinist software download](http://www.designandmake.com/index.php/software/)
+
+
+
