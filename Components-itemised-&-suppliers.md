@@ -92,7 +92,7 @@
 |	6			|	M2 Washers	|	0.06			|	any hardware store
 |	2			|	8mm Threaded rod 295mm	|	2			|	https://www.amazon.co.uk/Silver-Stainless-Steel-Threaded-Stock/dp/B00E0G1OO6/ref=sr_1_1?ie=UTF8&qid=1480439465&sr=8-1&keywords=8mm+threaded+bar
 |	12			|	Bearing blocks	|	24			|	http://ooznest.co.uk/index.php
-|	2			|	Pinion gear	|	4.08			|	http://www.ebay.co.uk/itm/291889849109?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
+|	2			|	Pinion gear 14-Tooth Pinion Gear 1.0 Mod 	|	4.08			|	http://www.ebay.co.uk/itm/291889849109?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
 |	4			|	OD 10mm bearings 6x10x3 mm	|	1.68			|	http://www.ebay.co.uk/itm/10-PCS-Miniature-Rubber-Sealed-Metal-Shielded-Metric-Radial-Ball-Bearing-Model/292126041094?_trkparms=aid%3D222007%26algo%3DSIM.MBE%26ao%3D1%26asc%3D46150%26meid%3De57daad7ed41482496124fc76648991f%26pid%3D100011%26rk%3D2%26rkt%3D12%26sd%3D400644059072&_trksid=p2047675.c100011.m1850
 |	1			|	22 mm bearing	|	0.28			|	http://www.ebay.co.uk/itm/10Pcs-Miniature-Model-Rubber-Sealed-Metal-Shielded-Metric-Ball-Bearings-/281958399181?var=&hash=item41a607bccd:m:mrrHly96slX7IWESy1IziwQ
 |	2			|	8mm vacuum tube 400mm	|	2			|	http://www.ebay.co.uk/itm/PVC-Tube-Clear-Plastic-Hose-Pipe-Food-Grade-Fish-Pond-Car-Aquariums-Fuel-Air-/291264414768?var=590417000308&hash=item43d0b64430:m:m2Lp9k3ZXxpBaJlqnvK-FJA
