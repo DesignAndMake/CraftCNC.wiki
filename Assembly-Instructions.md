@@ -1274,7 +1274,7 @@ Now refer back to Fig 124 in the electrical assembly instructions
 
 ## Appendix B
 # 'Flash Arduino with the Grbl controller'
-link (https://github.com/grbl/grbl/wiki/Flashing-Grbl-to-an-Arduino)
+[link](https://github.com/grbl/grbl/wiki/Flashing-Grbl-to-an-Arduino)
 
 #Assembly instructions
 
