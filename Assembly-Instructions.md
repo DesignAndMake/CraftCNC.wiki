@@ -1236,7 +1236,7 @@ Tighten the 4 bolts on the X axis index table.
 [back to top](#c-section-assembly)
 
 ## Appendix A
-#G Shield PCB and 8pin connector instructions
+# G Shield PCB and 8pin connector instructions
 
 ![Fig A1](https://github.com/DesignAndMake/CraftCNC/blob/master/CraftCNC_D1/Documentation/Assembly_Instructions/Images/Appendix_A/Fig%20A1.png)
 
@@ -1274,6 +1274,7 @@ Now refer back to Fig 124 in the electrical assembly instructions
 
 ## Appendix B
 # 'Flash Arduino with the Grbl controller'
+link (https://github.com/grbl/grbl/wiki/Flashing-Grbl-to-an-Arduino)
 
 #Assembly instructions
 
