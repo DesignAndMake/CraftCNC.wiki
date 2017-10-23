@@ -1273,7 +1273,7 @@ Now refer back to Fig 124 in the electrical assembly instructions
 [back to top](#c-section-assembly)
 
 ## Appendix B
-#'Flash Arduino with the Grbl controller'
+# 'Flash Arduino with the Grbl controller'
 
 #Assembly instructions
 
@@ -1282,7 +1282,7 @@ Now refer back to Fig 124 in the electrical assembly instructions
 
 
 ## Appendix D
-#Index Table Alignment.
+# Index Table Alignment.
 > Note: Before starting this section refer to fig 161 to 163 in the main assembly instructions and then continue with this section.
 
 Fig D1
