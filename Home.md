@@ -6,7 +6,7 @@ If you want to build your own machine follow these steps:
 * Download and laser cut the DXF files [10mm DXF files](https://github.com/DesignAndMake/CraftCNC/wiki/DXF-files-10mm),[5mm DXF files](https://github.com/DesignAndMake/CraftCNC/wiki/DXF-files-5mm), [3mm DXF files](https://github.com/DesignAndMake/CraftCNC/wiki/DXF-files-3mm),
 * Follow the [Assembly Instructions](https://github.com/DesignAndMake/CraftCNC/wiki/Assembly-Instructions)
 * Download and install the control software
-* Design and Machine with ***Free [Design and Make Machinist software download](http://www.designandmake.com/index.php/software/)
+* Design and Machine with ### Free [Design and Make Machinist software download](http://www.designandmake.com/index.php/software/)
 * Grab a project from [Design & Make](http://designandmakeit.com/)
 * You're off!
 * _**_Note_**_: For updates, check: [What's New page](https://github.com/DesignAndMake/CraftCNC/wiki/What%E2%80%99s-New:-Updates)
