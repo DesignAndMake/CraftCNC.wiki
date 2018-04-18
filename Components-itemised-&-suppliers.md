@@ -9,8 +9,8 @@
 |3	|Limit switches	|1.02	|http://www.ebay.co.uk/itm/291904765640?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
 |1	|Solderless power socket 	|4.09	|http://www.maplin.co.uk/search?text=power+socket+2.1&x=0&y=0
 |1	|alternative Solderless power socket 	|2.15	|https://www.amazon.co.uk/gp/product/B0118JTAM0/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
-|1	|Nema 17, 42x40x40, stepper motors with integral ballscrew	|24.99	|https://www.amazon.co.uk/Anycubic-Stepper-Integrated-Router-Printer/dp/B01KHJIWGC/ref=sr_1_4?ie=UTF8&qid=1480495602&sr=8-4&keywords=nema+17+stepper
-|2	|Nema 17, 34x40x40, 0.9 mictostep JK42HM34-1334	|23.98	|http://www.ebay.co.uk/itm/141501909088?_trksid=p2060353.m2749.l2649&var=440653541111&ssPageName=STRK%3AMEBIDX%3AIT
+|1	|Nema 17, 40x42x42, stepper motors with integral ballscrew	|24.99	|https://www.amazon.co.uk/Anycubic-Stepper-Integrated-Router-Printer/dp/B01KHJIWGC/ref=sr_1_4?ie=UTF8&qid=1480495602&sr=8-4&keywords=nema+17+stepper
+|2	|Nema 17, 34x42x42, 0.9 mictostep JK42HM34-1334	|23.98	|http://www.ebay.co.uk/itm/141501909088?_trksid=p2060353.m2749.l2649&var=440653541111&ssPageName=STRK%3AMEBIDX%3AIT
 |1	|Anti-backlash nut	|4.99	|http://www.ebay.co.uk/itm/322382170896?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
 |8	|Spade connectors	|1.52	|http://www.maplin.co.uk/p/maplin-miniature-female-spade-connector10-pack-n22an
 |1	|4 core ribbon cable, 5 meters 2A  - 24AWG	|7	|http://www.ebay.co.uk/itm/200988629496?_trksid=p2060353.m2749.l2649&var=500202702375&ssPageName=STRK%3AMEBIDX%3AIT
